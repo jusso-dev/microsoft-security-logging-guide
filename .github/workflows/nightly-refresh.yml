@@ -80,8 +80,9 @@ jobs:
         with:
           args: >-
             --no-progress
-            --max-retries 2
-            --exclude-file .lycheeignore
+            --max-concurrency 16
+            --max-retries 3
+            --retry-wait-time 5
             --exclude-loopback
             --exclude-private
             --exclude-path node_modules
@@ -175,6 +176,7 @@ jobs:
         run: pip install "mkdocs-material==9.8.2" pyyaml
 
       - name: Update drifted guides with Claude Code
+        id: claude
         uses: anthropics/claude-code-action@acfe7992852970efb4fee683d63d628e3e52df67 # v1
         env:
           # Scrub ANTHROPIC_API_KEY and other credentials from any subprocess spawned by Claude.
@@ -214,6 +216,64 @@ jobs:
                - Mark unconfirmed KQL lines with `// ASSUMPTION:`.
             5. Before finishing, run `npm run check` (`markdownlint-cli2`, `check-style.mjs`, `check-mermaid.mjs`) and fix every error until it exits 0.
             6. Do NOT modify `.github/`, `scripts/`, `package.json`, `package-lock.json`, `mkdocs.yml`, or dotfiles. Do NOT run `git commit` or `git push`. Leave your verified edits in the working tree so the workflow's independent CI gate can validate and push them.
+
+      - name: Report sanitized Claude failure reason
+        if: ${{ failure() && steps.claude.outcome == 'failure' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+
+          out = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "claude-execution-output.json"
+          if not out.is_file():
+              print("::warning::Claude execution output file not found; no error detail available.")
+              raise SystemExit(0)
+
+          raw = out.read_text(encoding="utf-8", errors="replace").strip()
+          records = []
+          try:
+              parsed = json.loads(raw)
+              records = parsed if isinstance(parsed, list) else [parsed]
+          except json.JSONDecodeError:
+              for line in raw.splitlines():
+                  line = line.strip()
+                  if not line:
+                      continue
+                  try:
+                      records.append(json.loads(line))
+                  except json.JSONDecodeError:
+                      continue
+
+          detail = None
+          for rec in reversed(records):
+              if not isinstance(rec, dict):
+                  continue
+              if rec.get("type") == "result" or rec.get("is_error") is True:
+                  for key in ("result", "error", "errors", "message"):
+                      val = rec.get(key)
+                      if val:
+                          detail = val if isinstance(val, str) else json.dumps(val)
+                          break
+                  if detail:
+                      break
+
+          if not detail:
+              print("::warning::Claude failed without an error message in claude-execution-output.json.")
+              raise SystemExit(0)
+
+          # Redact any credential-like tokens before logging on a public repo.
+          for pat in (
+              r"sk-ant-[A-Za-z0-9_-]+",
+              r"gh[pousr]_[A-Za-z0-9]+",
+              r"github_pat_[A-Za-z0-9_]+",
+              r"AKIA[0-9A-Z]{16}",
+              r"(?i)(bearer\s+)\S+",
+          ):
+              detail = re.sub(pat, "[REDACTED]", detail)
+
+          detail = " ".join(detail.split())[:500]
+          print(f"::error::Claude Code failure detail: {detail}")
+          PY
 
       - name: Secret and scope guard (hard gate)
         env:
@@ -255,8 +315,9 @@ jobs:
         with:
           args: >-
             --no-progress
-            --max-retries 2
-            --exclude-file .lycheeignore
+            --max-concurrency 16
+            --max-retries 3
+            --retry-wait-time 5
             --exclude-loopback
             --exclude-private
             --exclude-path node_modules

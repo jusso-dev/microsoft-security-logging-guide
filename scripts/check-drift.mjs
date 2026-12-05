@@ -137,6 +137,8 @@ function extractUrls(text) {
   };
 }
 
+const TRANSIENT_HTTP_CODES = new Set([429, 502, 503, 504]);
+
 function parseLycheeErrors(jsonPath) {
   const byFile = new Map();
   if (!jsonPath || !existsSync(jsonPath)) return byFile;
@@ -146,13 +148,14 @@ function parseLycheeErrors(jsonPath) {
     for (const [filePath, failures] of Object.entries(failMap)) {
       const rel = filePath.replace(/^\.\//, "");
       if (!Array.isArray(failures) || failures.length === 0) continue;
-      byFile.set(
-        rel,
-        failures.map((f) => ({
+      const actionable = failures
+        .filter((f) => !TRANSIENT_HTTP_CODES.has(Number(f.status?.code)))
+        .map((f) => ({
           url: f.url,
           status: f.status?.text || f.status?.code || "error",
-        })),
-      );
+        }));
+      if (actionable.length === 0) continue;
+      byFile.set(rel, actionable);
     }
   } catch (err) {
     console.error(`Warning: failed to parse lychee JSON (${jsonPath}): ${err.message}`);
