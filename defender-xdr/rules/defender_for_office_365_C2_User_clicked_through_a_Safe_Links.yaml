@@ -1,7 +1,7 @@
 id: f112da8b-656b-538f-bfa6-8031a8532f72
 displayName: 'Defender for Office 365 - User clicked through a Safe Links warning page'
 description: |
-  Safe Links did its job and the user went anyway. Treat the account as possibly compromised: check the device and recent sign-ins. MITRE: Initial Access T1566.002, Execution T1204.001. The same logic ships as a hunting query in the Defender XDR solution, but not as a rule, so this closes the gap. Source guide: email-collab/defender-for-office-365/README.md (C2).
+  Safe Links did its job and the user went anyway. Treat the account as possibly compromised: check the device and recent sign-ins. MITRE: Initial Access T1566.002, Execution T1204.001. The UrlClickEvents reference includes a similar example query, but it isn't a rule, so this closes the gap. Source guide: email-collab/defender-for-office-365/README.md (C2).
 severity: High
 frequency: PT1H
 lookbackPeriod: PT1H

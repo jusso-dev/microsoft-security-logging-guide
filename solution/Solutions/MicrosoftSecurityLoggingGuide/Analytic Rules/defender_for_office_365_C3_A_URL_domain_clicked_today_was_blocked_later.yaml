@@ -22,7 +22,7 @@ query: |
   | where TimeGenerated > ago(3d)
   | extend UrlDomain = tolower(parse_url(Url).Host)
   | summarize FirstClick = min(TimeGenerated), LastClick = max(TimeGenerated),
-              Users = dcount(AccountUpn), Allowed = countif(ActionType == "ClickAllowed" or IsClickedThrough != 0),
+              Users = dcount(AccountUpn), Allowed = countif(ActionType == "ClickAllowed" or IsClickedThrough == true),
               Blocked = countif(ActionType == "Blocked")
               by UrlDomain
   | where Allowed > 0 and Blocked > 0
