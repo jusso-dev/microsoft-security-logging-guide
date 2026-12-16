@@ -18,5 +18,8 @@
   },
   "allowScripts": {
     "puppeteer@25.18.1": true
+  },
+  "overrides": {
+    "katex": "^0.18.2"
   }
 }
