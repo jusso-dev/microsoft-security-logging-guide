@@ -165,7 +165,7 @@ Query 5 uses `Timestamp` rather than `TimeGenerated` because advanced hunting sc
 
 Two Content Hub solutions cover MDE:
 
-- **Microsoft Defender XDR** (version 3.2.2, Oct 2026): the connector plus the analytic rules below, hunting queries and workbooks.
+- **Microsoft Defender XDR** (version 3.2.4, Dec 2026): the connector plus the analytic rules below, hunting queries and workbooks.
 - **Microsoft Defender for Endpoint** (version 3.2.1, Oct 2026): the MDE playbooks, two hunting queries and one IOC rule (Aqua Blizzard AV hits, which reads `SecurityAlert`).
 
 Each rule needs the tables it queries streamed to Sentinel. If you're not streaming, run the same logic as a Defender XDR custom detection instead. Most rules below run hourly.
