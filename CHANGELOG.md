@@ -8,6 +8,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- **19 Dec 2026 nightly refresh.** Partial check of the Defender for Cloud Apps guide, the first file in the drift report. Two lines were tightened against the [Integrate Microsoft Sentinel with Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/siem-sentinel) page (updated 14 Dec 2026):
+  - [Microsoft Defender for Cloud Apps](cloud-apps/defender-for-cloud-apps/README.md): the SIEM agent deprecation now states that no new SIEM agents can be added since 19 June 2025, and that the Sentinel integration (Preview) is still supported.
+  - Checked against the [billing page](https://learn.microsoft.com/en-us/azure/sentinel/billing) (updated 5 Dec 2026), with no change: `SecurityAlert` and `SecurityIncident` from Defender XDR are free, and `McasShadowItReporting` is paid.
+  - Open item: the guide lists `AlertInfo` and `AlertEvidence` as free to ingest. The billing page does not list these tables as free, so this is unconfirmed and was left as is.
+  - "Last verified" is unchanged. The rest of the file, the Azure-Sentinel commit (`31a4016`), and the other Learn pages in the drift report were not checked.
+  - The other four files in the drift report were not processed this run.
+
 - **18 Dec 2026 nightly refresh.** Partial check of the five guides flagged by drift detection. Two guides were corrected where a Learn page confirmed the change:
   - [Microsoft Purview Data Loss Prevention](data-security/purview-dlp/README.md): `BehaviorInfo` and `BehaviorEntities` are now marked as in preview and not available for GCC, per the BehaviorInfo table page (updated 14 Dec 2026).
   - [Microsoft Defender for Endpoint](endpoint/defender-for-endpoint/README.md): the Defender XDR connector setup step now uses the Learn wording (enabled automatically when Sentinel is onboarded to the Defender portal). The unverified 1 July 2025 onboarding condition was removed.
