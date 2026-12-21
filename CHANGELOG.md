@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- **21 Dec 2026 nightly refresh.** Partial check of the Defender best-practice handbook, the first file in the drift report, against the pages it cites for ASR rules, controlled folder access and attack disruption exclusions:
+  - [Defender best-practice configurations](docs/defender-best-practices.md): the ASR rules row now follows the [ASR rules overview](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction) (updated 14 Dec 2026). Microsoft recommends Block mode for the standard protection rules without extensive testing, with WMI event subscription persistence the exception when Configuration Manager is used. Other rules still start in Audit. The row previously said to start every rule in Audit.
+  - Checked and matching, no change: the [controlled folder access](https://learn.microsoft.com/en-us/defender-endpoint/controlled-folders) page (updated 14 Dec 2026) still recommends Audit mode before Block, and the [attack disruption exclusions](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption-exclusions) page (updated 5 Dec 2026) still lists user, device group and IP exclusions.
+  - Not checked this run: the other links in the handbook and the other drift report pages for it. "Last verified" is unchanged because the full handbook has not been re-verified. The other four files in the drift report were not processed this run.
+  - The markdown lint and style checks were not run in this session because the sandbox would not start for shell commands.
+
 - **19 Dec 2026 nightly refresh.** Partial check of the Defender for Cloud Apps guide, the first file in the drift report. Two lines were tightened against the [Integrate Microsoft Sentinel with Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/siem-sentinel) page (updated 14 Dec 2026):
   - [Microsoft Defender for Cloud Apps](cloud-apps/defender-for-cloud-apps/README.md): the SIEM agent deprecation now states that no new SIEM agents can be added since 19 June 2025, and that the Sentinel integration (Preview) is still supported.
   - Checked against the [billing page](https://learn.microsoft.com/en-us/azure/sentinel/billing) (updated 5 Dec 2026), with no change: `SecurityAlert` and `SecurityIncident` from Defender XDR are free, and `McasShadowItReporting` is paid.
