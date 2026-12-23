@@ -74,6 +74,7 @@ nav:
           - identity/index.md
           - Microsoft Entra ID: identity/entra-id/index.md
           - Microsoft Entra ID Protection: identity/entra-id-protection/index.md
+          - Microsoft Entra Agent ID: identity/entra-agent-id/index.md
           - Microsoft Defender for Identity: identity/defender-for-identity/index.md
           - Active Directory (on-premises): identity/active-directory-on-prem/index.md
           - Active Directory Federation Services (AD FS): identity/adfs/index.md
@@ -117,6 +118,8 @@ nav:
           - ai/index.md
           - Microsoft 365 Copilot: ai/microsoft-365-copilot/index.md
           - Microsoft Foundry & Azure OpenAI: ai/azure-openai-ai-foundry/index.md
+          - Local AI agents: ai/local-ai-agents/index.md
+          - Agent controls lab: labs/agent-controls/index.md
       - DevOps:
           - devops/index.md
           - GitHub (Enterprise Cloud): devops/github/index.md

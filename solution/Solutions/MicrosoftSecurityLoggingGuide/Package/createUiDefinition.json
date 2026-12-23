@@ -6,7 +6,7 @@
     "config": {
       "isWizard": false,
       "basics": {
-        "description": "Deploys the **Microsoft Security Logging Guide** Microsoft Sentinel Content Hub V3 solution into an existing Sentinel-enabled Log Analytics workspace.\n\n**Analytic Rules:** 122, **Hunting Queries:** 22, **Workbooks:** 2\n\n[View guide and source KQL](https://github.com/jusso-dev/microsoft-security-logging-guide)",
+        "description": "Deploys the **Microsoft Security Logging Guide** Microsoft Sentinel Content Hub V3 solution into an existing Sentinel-enabled Log Analytics workspace.\n\n**Analytic Rules:** 122, **Hunting Queries:** 26, **Workbooks:** 2\n\n[View guide and source KQL](https://github.com/jusso-dev/microsoft-security-logging-guide)",
         "subscription": {
           "resourceProviders": [
             "Microsoft.OperationsManagement/solutions",
@@ -64,7 +64,7 @@
           {
             "name": "DeployHuntingQuery",
             "type": "Microsoft.Common.CheckBox",
-            "label": "Deploy Hunting Queries (22)",
+            "label": "Deploy Hunting Queries (26)",
             "defaultValue": true,
             "toolTip": "Installs hunting queries from the product guides and operational packs."
           },

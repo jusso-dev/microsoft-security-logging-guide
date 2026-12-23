@@ -3,7 +3,7 @@
   "contentVersion": "1.0.0.0",
   "metadata": {
     "author": "jusso-dev",
-    "comments": "Microsoft Sentinel Content Hub V3 solution generated from https://github.com/jusso-dev/microsoft-security-logging-guide. Deploys 122 analytic rule templates, 22 hunting queries and 2 workbooks into an existing Log Analytics workspace."
+    "comments": "Microsoft Sentinel Content Hub V3 solution generated from https://github.com/jusso-dev/microsoft-security-logging-guide. Deploys 122 analytic rule templates, 26 hunting queries and 2 workbooks into an existing Log Analytics workspace."
   },
   "parameters": {
     "location": {
@@ -936,129 +936,153 @@
     },
     "huntingQueryObject2": {
       "huntingQueryVersion2": "1.0.0",
-      "_huntingQuerycontentId2": "f50852e8-fbd3-5d92-ac6c-cb6e06df0f9b",
-      "huntingQueryTemplateSpecName2": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('f50852e8-fbd3-5d92-ac6c-cb6e06df0f9b')))]",
-      "_huntingQuerycontentProductId2": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','f50852e8-fbd3-5d92-ac6c-cb6e06df0f9b','-','1.0.0')))]"
+      "_huntingQuerycontentId2": "a930c147-7e22-544b-9438-485a37d3c1ac",
+      "huntingQueryTemplateSpecName2": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('a930c147-7e22-544b-9438-485a37d3c1ac')))]",
+      "_huntingQuerycontentProductId2": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','a930c147-7e22-544b-9438-485a37d3c1ac','-','1.0.0')))]"
     },
     "huntingQueryObject3": {
       "huntingQueryVersion3": "1.0.0",
-      "_huntingQuerycontentId3": "79d94a47-7e2c-54e3-8016-37d557bd37a9",
-      "huntingQueryTemplateSpecName3": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('79d94a47-7e2c-54e3-8016-37d557bd37a9')))]",
-      "_huntingQuerycontentProductId3": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','79d94a47-7e2c-54e3-8016-37d557bd37a9','-','1.0.0')))]"
+      "_huntingQuerycontentId3": "87516c11-a8a9-52ce-9c41-233bc1c1608a",
+      "huntingQueryTemplateSpecName3": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('87516c11-a8a9-52ce-9c41-233bc1c1608a')))]",
+      "_huntingQuerycontentProductId3": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','87516c11-a8a9-52ce-9c41-233bc1c1608a','-','1.0.0')))]"
     },
     "huntingQueryObject4": {
       "huntingQueryVersion4": "1.0.0",
-      "_huntingQuerycontentId4": "bd889d40-fde5-5887-b39c-b142a5fe0809",
-      "huntingQueryTemplateSpecName4": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('bd889d40-fde5-5887-b39c-b142a5fe0809')))]",
-      "_huntingQuerycontentProductId4": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','bd889d40-fde5-5887-b39c-b142a5fe0809','-','1.0.0')))]"
+      "_huntingQuerycontentId4": "f50852e8-fbd3-5d92-ac6c-cb6e06df0f9b",
+      "huntingQueryTemplateSpecName4": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('f50852e8-fbd3-5d92-ac6c-cb6e06df0f9b')))]",
+      "_huntingQuerycontentProductId4": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','f50852e8-fbd3-5d92-ac6c-cb6e06df0f9b','-','1.0.0')))]"
     },
     "huntingQueryObject5": {
       "huntingQueryVersion5": "1.0.0",
-      "_huntingQuerycontentId5": "3d878100-4218-5ca7-a9e0-b811db98128b",
-      "huntingQueryTemplateSpecName5": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('3d878100-4218-5ca7-a9e0-b811db98128b')))]",
-      "_huntingQuerycontentProductId5": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','3d878100-4218-5ca7-a9e0-b811db98128b','-','1.0.0')))]"
+      "_huntingQuerycontentId5": "79d94a47-7e2c-54e3-8016-37d557bd37a9",
+      "huntingQueryTemplateSpecName5": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('79d94a47-7e2c-54e3-8016-37d557bd37a9')))]",
+      "_huntingQuerycontentProductId5": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','79d94a47-7e2c-54e3-8016-37d557bd37a9','-','1.0.0')))]"
     },
     "huntingQueryObject6": {
       "huntingQueryVersion6": "1.0.0",
-      "_huntingQuerycontentId6": "dd832713-9f55-51ef-a9f0-1349b294adce",
-      "huntingQueryTemplateSpecName6": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('dd832713-9f55-51ef-a9f0-1349b294adce')))]",
-      "_huntingQuerycontentProductId6": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','dd832713-9f55-51ef-a9f0-1349b294adce','-','1.0.0')))]"
+      "_huntingQuerycontentId6": "bd889d40-fde5-5887-b39c-b142a5fe0809",
+      "huntingQueryTemplateSpecName6": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('bd889d40-fde5-5887-b39c-b142a5fe0809')))]",
+      "_huntingQuerycontentProductId6": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','bd889d40-fde5-5887-b39c-b142a5fe0809','-','1.0.0')))]"
     },
     "huntingQueryObject7": {
       "huntingQueryVersion7": "1.0.0",
-      "_huntingQuerycontentId7": "f97326b3-590a-51a8-b842-2acee1c0932b",
-      "huntingQueryTemplateSpecName7": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('f97326b3-590a-51a8-b842-2acee1c0932b')))]",
-      "_huntingQuerycontentProductId7": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','f97326b3-590a-51a8-b842-2acee1c0932b','-','1.0.0')))]"
+      "_huntingQuerycontentId7": "3d878100-4218-5ca7-a9e0-b811db98128b",
+      "huntingQueryTemplateSpecName7": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('3d878100-4218-5ca7-a9e0-b811db98128b')))]",
+      "_huntingQuerycontentProductId7": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','3d878100-4218-5ca7-a9e0-b811db98128b','-','1.0.0')))]"
     },
     "huntingQueryObject8": {
       "huntingQueryVersion8": "1.0.0",
-      "_huntingQuerycontentId8": "de7c673f-4ce4-5ad6-8b62-9a9c0cfdb8e9",
-      "huntingQueryTemplateSpecName8": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('de7c673f-4ce4-5ad6-8b62-9a9c0cfdb8e9')))]",
-      "_huntingQuerycontentProductId8": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','de7c673f-4ce4-5ad6-8b62-9a9c0cfdb8e9','-','1.0.0')))]"
+      "_huntingQuerycontentId8": "dd832713-9f55-51ef-a9f0-1349b294adce",
+      "huntingQueryTemplateSpecName8": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('dd832713-9f55-51ef-a9f0-1349b294adce')))]",
+      "_huntingQuerycontentProductId8": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','dd832713-9f55-51ef-a9f0-1349b294adce','-','1.0.0')))]"
     },
     "huntingQueryObject9": {
       "huntingQueryVersion9": "1.0.0",
-      "_huntingQuerycontentId9": "7008e034-6378-5776-8938-9ab41ec78a2c",
-      "huntingQueryTemplateSpecName9": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('7008e034-6378-5776-8938-9ab41ec78a2c')))]",
-      "_huntingQuerycontentProductId9": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','7008e034-6378-5776-8938-9ab41ec78a2c','-','1.0.0')))]"
+      "_huntingQuerycontentId9": "f97326b3-590a-51a8-b842-2acee1c0932b",
+      "huntingQueryTemplateSpecName9": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('f97326b3-590a-51a8-b842-2acee1c0932b')))]",
+      "_huntingQuerycontentProductId9": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','f97326b3-590a-51a8-b842-2acee1c0932b','-','1.0.0')))]"
     },
     "huntingQueryObject10": {
       "huntingQueryVersion10": "1.0.0",
-      "_huntingQuerycontentId10": "fc6313b3-7fd5-59aa-95af-a0e81965bbfb",
-      "huntingQueryTemplateSpecName10": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('fc6313b3-7fd5-59aa-95af-a0e81965bbfb')))]",
-      "_huntingQuerycontentProductId10": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','fc6313b3-7fd5-59aa-95af-a0e81965bbfb','-','1.0.0')))]"
+      "_huntingQuerycontentId10": "de7c673f-4ce4-5ad6-8b62-9a9c0cfdb8e9",
+      "huntingQueryTemplateSpecName10": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('de7c673f-4ce4-5ad6-8b62-9a9c0cfdb8e9')))]",
+      "_huntingQuerycontentProductId10": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','de7c673f-4ce4-5ad6-8b62-9a9c0cfdb8e9','-','1.0.0')))]"
     },
     "huntingQueryObject11": {
       "huntingQueryVersion11": "1.0.0",
-      "_huntingQuerycontentId11": "9e18ef69-4a7b-5c53-abe4-5b3440076c34",
-      "huntingQueryTemplateSpecName11": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('9e18ef69-4a7b-5c53-abe4-5b3440076c34')))]",
-      "_huntingQuerycontentProductId11": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','9e18ef69-4a7b-5c53-abe4-5b3440076c34','-','1.0.0')))]"
+      "_huntingQuerycontentId11": "7008e034-6378-5776-8938-9ab41ec78a2c",
+      "huntingQueryTemplateSpecName11": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('7008e034-6378-5776-8938-9ab41ec78a2c')))]",
+      "_huntingQuerycontentProductId11": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','7008e034-6378-5776-8938-9ab41ec78a2c','-','1.0.0')))]"
     },
     "huntingQueryObject12": {
       "huntingQueryVersion12": "1.0.0",
-      "_huntingQuerycontentId12": "03482a61-90fc-5a59-bf39-5f30a9561369",
-      "huntingQueryTemplateSpecName12": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('03482a61-90fc-5a59-bf39-5f30a9561369')))]",
-      "_huntingQuerycontentProductId12": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','03482a61-90fc-5a59-bf39-5f30a9561369','-','1.0.0')))]"
+      "_huntingQuerycontentId12": "fc6313b3-7fd5-59aa-95af-a0e81965bbfb",
+      "huntingQueryTemplateSpecName12": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('fc6313b3-7fd5-59aa-95af-a0e81965bbfb')))]",
+      "_huntingQuerycontentProductId12": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','fc6313b3-7fd5-59aa-95af-a0e81965bbfb','-','1.0.0')))]"
     },
     "huntingQueryObject13": {
       "huntingQueryVersion13": "1.0.0",
-      "_huntingQuerycontentId13": "88ecd85d-2c8f-5d4b-96bf-94b949ae94c7",
-      "huntingQueryTemplateSpecName13": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('88ecd85d-2c8f-5d4b-96bf-94b949ae94c7')))]",
-      "_huntingQuerycontentProductId13": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','88ecd85d-2c8f-5d4b-96bf-94b949ae94c7','-','1.0.0')))]"
+      "_huntingQuerycontentId13": "9e18ef69-4a7b-5c53-abe4-5b3440076c34",
+      "huntingQueryTemplateSpecName13": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('9e18ef69-4a7b-5c53-abe4-5b3440076c34')))]",
+      "_huntingQuerycontentProductId13": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','9e18ef69-4a7b-5c53-abe4-5b3440076c34','-','1.0.0')))]"
     },
     "huntingQueryObject14": {
       "huntingQueryVersion14": "1.0.0",
-      "_huntingQuerycontentId14": "14537225-cd0f-53de-8b8f-fa8372fd88b0",
-      "huntingQueryTemplateSpecName14": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('14537225-cd0f-53de-8b8f-fa8372fd88b0')))]",
-      "_huntingQuerycontentProductId14": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','14537225-cd0f-53de-8b8f-fa8372fd88b0','-','1.0.0')))]"
+      "_huntingQuerycontentId14": "03482a61-90fc-5a59-bf39-5f30a9561369",
+      "huntingQueryTemplateSpecName14": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('03482a61-90fc-5a59-bf39-5f30a9561369')))]",
+      "_huntingQuerycontentProductId14": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','03482a61-90fc-5a59-bf39-5f30a9561369','-','1.0.0')))]"
     },
     "huntingQueryObject15": {
       "huntingQueryVersion15": "1.0.0",
-      "_huntingQuerycontentId15": "5d7247ca-e5d6-5da3-90ab-6071af58595b",
-      "huntingQueryTemplateSpecName15": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('5d7247ca-e5d6-5da3-90ab-6071af58595b')))]",
-      "_huntingQuerycontentProductId15": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','5d7247ca-e5d6-5da3-90ab-6071af58595b','-','1.0.0')))]"
+      "_huntingQuerycontentId15": "88ecd85d-2c8f-5d4b-96bf-94b949ae94c7",
+      "huntingQueryTemplateSpecName15": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('88ecd85d-2c8f-5d4b-96bf-94b949ae94c7')))]",
+      "_huntingQuerycontentProductId15": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','88ecd85d-2c8f-5d4b-96bf-94b949ae94c7','-','1.0.0')))]"
     },
     "huntingQueryObject16": {
       "huntingQueryVersion16": "1.0.0",
-      "_huntingQuerycontentId16": "945ea2d7-e61a-573e-8205-4df1f37963b6",
-      "huntingQueryTemplateSpecName16": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('945ea2d7-e61a-573e-8205-4df1f37963b6')))]",
-      "_huntingQuerycontentProductId16": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','945ea2d7-e61a-573e-8205-4df1f37963b6','-','1.0.0')))]"
+      "_huntingQuerycontentId16": "14537225-cd0f-53de-8b8f-fa8372fd88b0",
+      "huntingQueryTemplateSpecName16": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('14537225-cd0f-53de-8b8f-fa8372fd88b0')))]",
+      "_huntingQuerycontentProductId16": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','14537225-cd0f-53de-8b8f-fa8372fd88b0','-','1.0.0')))]"
     },
     "huntingQueryObject17": {
       "huntingQueryVersion17": "1.0.0",
-      "_huntingQuerycontentId17": "47786489-74eb-5029-82b9-619bd955a97b",
-      "huntingQueryTemplateSpecName17": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('47786489-74eb-5029-82b9-619bd955a97b')))]",
-      "_huntingQuerycontentProductId17": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','47786489-74eb-5029-82b9-619bd955a97b','-','1.0.0')))]"
+      "_huntingQuerycontentId17": "5d7247ca-e5d6-5da3-90ab-6071af58595b",
+      "huntingQueryTemplateSpecName17": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('5d7247ca-e5d6-5da3-90ab-6071af58595b')))]",
+      "_huntingQuerycontentProductId17": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','5d7247ca-e5d6-5da3-90ab-6071af58595b','-','1.0.0')))]"
     },
     "huntingQueryObject18": {
       "huntingQueryVersion18": "1.0.0",
-      "_huntingQuerycontentId18": "b2b5059d-6ad3-5f9d-8e08-45bbcf21f439",
-      "huntingQueryTemplateSpecName18": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('b2b5059d-6ad3-5f9d-8e08-45bbcf21f439')))]",
-      "_huntingQuerycontentProductId18": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','b2b5059d-6ad3-5f9d-8e08-45bbcf21f439','-','1.0.0')))]"
+      "_huntingQuerycontentId18": "945ea2d7-e61a-573e-8205-4df1f37963b6",
+      "huntingQueryTemplateSpecName18": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('945ea2d7-e61a-573e-8205-4df1f37963b6')))]",
+      "_huntingQuerycontentProductId18": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','945ea2d7-e61a-573e-8205-4df1f37963b6','-','1.0.0')))]"
     },
     "huntingQueryObject19": {
       "huntingQueryVersion19": "1.0.0",
-      "_huntingQuerycontentId19": "01b78f8f-43d6-5138-ad64-f1f8be98bf94",
-      "huntingQueryTemplateSpecName19": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('01b78f8f-43d6-5138-ad64-f1f8be98bf94')))]",
-      "_huntingQuerycontentProductId19": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','01b78f8f-43d6-5138-ad64-f1f8be98bf94','-','1.0.0')))]"
+      "_huntingQuerycontentId19": "5c8099e8-e85c-55c2-b533-6aade9618fd9",
+      "huntingQueryTemplateSpecName19": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('5c8099e8-e85c-55c2-b533-6aade9618fd9')))]",
+      "_huntingQuerycontentProductId19": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','5c8099e8-e85c-55c2-b533-6aade9618fd9','-','1.0.0')))]"
     },
     "huntingQueryObject20": {
       "huntingQueryVersion20": "1.0.0",
-      "_huntingQuerycontentId20": "e5dd3895-44cd-5d55-9174-eab79e05ba7d",
-      "huntingQueryTemplateSpecName20": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('e5dd3895-44cd-5d55-9174-eab79e05ba7d')))]",
-      "_huntingQuerycontentProductId20": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','e5dd3895-44cd-5d55-9174-eab79e05ba7d','-','1.0.0')))]"
+      "_huntingQuerycontentId20": "c0b5fdbc-d8f5-5bb9-8fe7-4fcc18514674",
+      "huntingQueryTemplateSpecName20": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('c0b5fdbc-d8f5-5bb9-8fe7-4fcc18514674')))]",
+      "_huntingQuerycontentProductId20": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','c0b5fdbc-d8f5-5bb9-8fe7-4fcc18514674','-','1.0.0')))]"
     },
     "huntingQueryObject21": {
       "huntingQueryVersion21": "1.0.0",
-      "_huntingQuerycontentId21": "7cbea99d-8897-596f-bc33-59ec90425cc2",
-      "huntingQueryTemplateSpecName21": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('7cbea99d-8897-596f-bc33-59ec90425cc2')))]",
-      "_huntingQuerycontentProductId21": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','7cbea99d-8897-596f-bc33-59ec90425cc2','-','1.0.0')))]"
+      "_huntingQuerycontentId21": "47786489-74eb-5029-82b9-619bd955a97b",
+      "huntingQueryTemplateSpecName21": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('47786489-74eb-5029-82b9-619bd955a97b')))]",
+      "_huntingQuerycontentProductId21": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','47786489-74eb-5029-82b9-619bd955a97b','-','1.0.0')))]"
     },
     "huntingQueryObject22": {
       "huntingQueryVersion22": "1.0.0",
-      "_huntingQuerycontentId22": "2a795d35-d059-59b4-9e93-dac59c2723fb",
-      "huntingQueryTemplateSpecName22": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('2a795d35-d059-59b4-9e93-dac59c2723fb')))]",
-      "_huntingQuerycontentProductId22": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','2a795d35-d059-59b4-9e93-dac59c2723fb','-','1.0.0')))]"
+      "_huntingQuerycontentId22": "b2b5059d-6ad3-5f9d-8e08-45bbcf21f439",
+      "huntingQueryTemplateSpecName22": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('b2b5059d-6ad3-5f9d-8e08-45bbcf21f439')))]",
+      "_huntingQuerycontentProductId22": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','b2b5059d-6ad3-5f9d-8e08-45bbcf21f439','-','1.0.0')))]"
+    },
+    "huntingQueryObject23": {
+      "huntingQueryVersion23": "1.0.0",
+      "_huntingQuerycontentId23": "01b78f8f-43d6-5138-ad64-f1f8be98bf94",
+      "huntingQueryTemplateSpecName23": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('01b78f8f-43d6-5138-ad64-f1f8be98bf94')))]",
+      "_huntingQuerycontentProductId23": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','01b78f8f-43d6-5138-ad64-f1f8be98bf94','-','1.0.0')))]"
+    },
+    "huntingQueryObject24": {
+      "huntingQueryVersion24": "1.0.0",
+      "_huntingQuerycontentId24": "e5dd3895-44cd-5d55-9174-eab79e05ba7d",
+      "huntingQueryTemplateSpecName24": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('e5dd3895-44cd-5d55-9174-eab79e05ba7d')))]",
+      "_huntingQuerycontentProductId24": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','e5dd3895-44cd-5d55-9174-eab79e05ba7d','-','1.0.0')))]"
+    },
+    "huntingQueryObject25": {
+      "huntingQueryVersion25": "1.0.0",
+      "_huntingQuerycontentId25": "7cbea99d-8897-596f-bc33-59ec90425cc2",
+      "huntingQueryTemplateSpecName25": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('7cbea99d-8897-596f-bc33-59ec90425cc2')))]",
+      "_huntingQuerycontentProductId25": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','7cbea99d-8897-596f-bc33-59ec90425cc2','-','1.0.0')))]"
+    },
+    "huntingQueryObject26": {
+      "huntingQueryVersion26": "1.0.0",
+      "_huntingQuerycontentId26": "2a795d35-d059-59b4-9e93-dac59c2723fb",
+      "huntingQueryTemplateSpecName26": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat(parameters('workspace'),'-hq-',uniqueString('2a795d35-d059-59b4-9e93-dac59c2723fb')))]",
+      "_huntingQuerycontentProductId26": "[concat(take(variables('_solutionId'),50),'-','hq','-',uniqueString(concat(variables('_solutionId'),'-','HuntingQuery','-','2a795d35-d059-59b4-9e93-dac59c2723fb','-','1.0.0')))]"
     },
     "workbookVersion1": "1.0.0",
     "workbookContentId1": "MSLG_IngestionHealthAndTableFreshness",
@@ -1085,7 +1109,7 @@
         "contentSchemaVersion": "3.0.0",
         "displayName": "Microsoft Security Logging Guide",
         "publisherDisplayName": "jusso-dev",
-        "descriptionHtml": "<p>Community-maintained Microsoft Sentinel solution packaged from the <a href=\"https://github.com/jusso-dev/microsoft-security-logging-guide\">Microsoft security logging guide</a>. Includes <strong>122 analytic rule templates</strong>, <strong>22 hunting queries</strong> and <strong>2 workbooks</strong> covering all 38 documented Microsoft security log sources, ingestion health monitoring and cost estimation.</p>",
+        "descriptionHtml": "<p>Community-maintained Microsoft Sentinel solution packaged from the <a href=\"https://github.com/jusso-dev/microsoft-security-logging-guide\">Microsoft security logging guide</a>. Includes <strong>122 analytic rule templates</strong>, <strong>26 hunting queries</strong> and <strong>2 workbooks</strong> covering all 38 documented Microsoft security log sources, ingestion health monitoring and cost estimation.</p>",
         "contentKind": "Solution",
         "contentProductId": "[variables('_solutioncontentProductId')]",
         "id": "[variables('_solutioncontentProductId')]",
@@ -1826,6 +1850,26 @@
               "kind": "HuntingQuery",
               "contentId": "[variables('huntingQueryObject22')._huntingQuerycontentId22]",
               "version": "[variables('huntingQueryObject22').huntingQueryVersion22]"
+            },
+            {
+              "kind": "HuntingQuery",
+              "contentId": "[variables('huntingQueryObject23')._huntingQuerycontentId23]",
+              "version": "[variables('huntingQueryObject23').huntingQueryVersion23]"
+            },
+            {
+              "kind": "HuntingQuery",
+              "contentId": "[variables('huntingQueryObject24')._huntingQuerycontentId24]",
+              "version": "[variables('huntingQueryObject24').huntingQueryVersion24]"
+            },
+            {
+              "kind": "HuntingQuery",
+              "contentId": "[variables('huntingQueryObject25')._huntingQuerycontentId25]",
+              "version": "[variables('huntingQueryObject25').huntingQueryVersion25]"
+            },
+            {
+              "kind": "HuntingQuery",
+              "contentId": "[variables('huntingQueryObject26')._huntingQuerycontentId26]",
+              "version": "[variables('huntingQueryObject26').huntingQueryVersion26]"
             },
             {
               "kind": "Workbook",
@@ -15531,7 +15575,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "365 Copilot - Copilot activity by users who had a medium or high risk sign-in in the last 24h Hunting Query template version 1.0.0",
+        "description": "Local AI agents (Defender runtime protection and MCP firewall) - MCP servers seen for the first time in the last day Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject2').huntingQueryVersion2]",
@@ -15545,14 +15589,14 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "365 Copilot - Copilot activity by users who had a medium or high risk sign-in in the last 24h",
+                "displayName": "Local AI agents (Defender runtime protection and MCP firewall) - MCP servers seen for the first time in the last day",
                 "category": "Hunting Queries",
-                "query": "// Hunt: Copilot activity by users who had a medium or high risk sign-in in the last 24h\nlet risky_users = SigninLogs\n    | where TimeGenerated > ago(1d)\n    | where RiskLevelDuringSignIn in (\"medium\", \"high\")\n    | summarize LastRiskySignIn = max(TimeGenerated) by ActorName = tolower(UserPrincipalName);\nCopilotActivity\n| where TimeGenerated > ago(1d)\n| extend ActorLower = tolower(ActorName)\n| join kind=inner risky_users on $left.ActorLower == $right.ActorName\n| where TimeGenerated >= LastRiskySignIn\n| project TimeGenerated, ActorName, RecordType, AppHost, AgentName, SrcIpAddr, LastRiskySignIn",
+                "query": "// Hunt: MCP servers seen for the first time in the last day\nlet Known = NetworkAccessGenerativeAIInsights\n    | where TimeGenerated between (ago(14d) .. ago(1d))\n    | where Activity =~ \"MCP\"\n    | distinct DestinationUrl;\nNetworkAccessGenerativeAIInsights\n| where TimeGenerated > ago(1d)\n| where Activity =~ \"MCP\" and DestinationUrl !in (Known)\n| summarize FirstSeen = min(TimeGenerated), Users = make_set(UserPrincipalName, 25), Tools = make_set(McpPrimitiveNames, 25) by DestinationUrl, McpServerName\n| order by FirstSeen desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Copilot activity from unusual regions or new IPs.** Join CopilotActivity against SigninLogs on ActorName == UserPrincipalName to spot Copilot usage originating outside expected corporate countries or immediately after an anomalous sign-in. Source guide: ai/microsoft-365-copilot/README.md."
+                    "value": "MCP servers seen for the first time in the last day Source guide: ai/local-ai-agents/README.md."
                   },
                   {
                     "name": "tactics",
@@ -15595,7 +15639,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject2')._huntingQuerycontentId2]",
         "contentKind": "HuntingQuery",
-        "displayName": "365 Copilot - Copilot activity by users who had a medium or high risk sign-in in the last 24h",
+        "displayName": "Local AI agents (Defender runtime protection and MCP firewall) - MCP servers seen for the first time in the last day",
         "contentProductId": "[variables('huntingQueryObject2')._huntingQuerycontentProductId2]",
         "id": "[variables('huntingQueryObject2')._huntingQuerycontentProductId2]",
         "version": "[variables('huntingQueryObject2').huntingQueryVersion2]"
@@ -15611,7 +15655,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Azure Kubernetes Service (AKS) - Recommended hunt: Anonymous or failed API authentication spikes Hunting Query template version 1.0.0",
+        "description": "Local AI agents (Defender runtime protection and MCP firewall) - repeated attempts at a blocked MCP tool Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject3').huntingQueryVersion3]",
@@ -15625,18 +15669,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Azure Kubernetes Service (AKS) - Recommended hunt: Anonymous or failed API authentication spikes",
+                "displayName": "Local AI agents (Defender runtime protection and MCP firewall) - repeated attempts at a blocked MCP tool",
                 "category": "Hunting Queries",
-                "query": "AKSAuditAdmin\n| where TimeGenerated > ago(7d)\n| extend ResponseCode = toint(ResponseStatus.code), Username = tostring(User.username)\n| where ResponseCode in (401, 403)\n| summarize Attempts = count(), Targets = make_set(tostring(ObjectRef.resource), 10)\n    by Username, SourceIp = tostring(SourceIps[0]), ResponseCode, Cluster = _ResourceId\n| where Attempts >= 20\n| order by Attempts desc",
+                "query": "// Hunt: repeated attempts at a blocked MCP tool\nNetworkAccessGenerativeAIInsights\n| where TimeGenerated > ago(7d)\n| where Activity =~ \"MCP\" and Action =~ \"block\"\n| summarize Attempts = count(), Sessions = dcount(SessionId), LastSeen = max(TimeGenerated) by UserPrincipalName, McpClientName, DestinationUrl, McpPrimitiveNames\n| where Attempts >= 5\n| order by Attempts desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Recommended hunt: Anonymous or failed API authentication spikes.** Hunt AKSAuditAdmin for 401 and 403 bursts indicating probing or misconfigured/stolen service account tokens: Source guide: azure/aks/README.md."
+                    "value": "repeated attempts at a blocked MCP tool Source guide: ai/local-ai-agents/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "PrivilegeEscalation"
+                    "value": "Discovery"
                   }
                 ]
               }
@@ -15675,7 +15719,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject3')._huntingQuerycontentId3]",
         "contentKind": "HuntingQuery",
-        "displayName": "Azure Kubernetes Service (AKS) - Recommended hunt: Anonymous or failed API authentication spikes",
+        "displayName": "Local AI agents (Defender runtime protection and MCP firewall) - repeated attempts at a blocked MCP tool",
         "contentProductId": "[variables('huntingQueryObject3')._huntingQuerycontentProductId3]",
         "id": "[variables('huntingQueryObject3')._huntingQuerycontentProductId3]",
         "version": "[variables('huntingQueryObject3').huntingQueryVersion3]"
@@ -15691,7 +15735,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Azure App Service and Azure Functions - Recommended hunt: IP restriction denials spike Hunting Query template version 1.0.0",
+        "description": "365 Copilot - Copilot activity by users who had a medium or high risk sign-in in the last 24h Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject4').huntingQueryVersion4]",
@@ -15705,14 +15749,14 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Azure App Service and Azure Functions - Recommended hunt: IP restriction denials spike",
+                "displayName": "365 Copilot - Copilot activity by users who had a medium or high risk sign-in in the last 24h",
                 "category": "Hunting Queries",
-                "query": "AppServiceIPSecAuditLogs\n| where TimeGenerated > ago(7d)\n| where Result =~ \"Denied\"\n| summarize DeniedCount = count(), Hosts = make_set(CsHost, 10) by CIp, _ResourceId\n| where DeniedCount >= 50\n| order by DeniedCount desc",
+                "query": "// Hunt: Copilot activity by users who had a medium or high risk sign-in in the last 24h\nlet risky_users = SigninLogs\n    | where TimeGenerated > ago(1d)\n    | where RiskLevelDuringSignIn in (\"medium\", \"high\")\n    | summarize LastRiskySignIn = max(TimeGenerated) by ActorName = tolower(UserPrincipalName);\nCopilotActivity\n| where TimeGenerated > ago(1d)\n| extend ActorLower = tolower(ActorName)\n| join kind=inner risky_users on $left.ActorLower == $right.ActorName\n| where TimeGenerated >= LastRiskySignIn\n| project TimeGenerated, ActorName, RecordType, AppHost, AgentName, SrcIpAddr, LastRiskySignIn",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Recommended hunt: IP restriction denials spike.** Hunt AppServiceIPSecAuditLogs for IPs repeatedly denied by access restrictions (scanning or attempting to reach private/internal web apps): Source guide: azure/app-service-functions/README.md."
+                    "value": "- **Copilot activity from unusual regions or new IPs.** Join CopilotActivity against SigninLogs on ActorName == UserPrincipalName to spot Copilot usage originating outside expected corporate countries or immediately after an anomalous sign-in. Source guide: ai/microsoft-365-copilot/README.md."
                   },
                   {
                     "name": "tactics",
@@ -15755,7 +15799,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject4')._huntingQuerycontentId4]",
         "contentKind": "HuntingQuery",
-        "displayName": "Azure App Service and Azure Functions - Recommended hunt: IP restriction denials spike",
+        "displayName": "365 Copilot - Copilot activity by users who had a medium or high risk sign-in in the last 24h",
         "contentProductId": "[variables('huntingQueryObject4')._huntingQuerycontentProductId4]",
         "id": "[variables('huntingQueryObject4')._huntingQuerycontentProductId4]",
         "version": "[variables('huntingQueryObject4').huntingQueryVersion4]"
@@ -15771,7 +15815,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Azure App Service and Azure Functions - Recommended hunt: Function App error or critical bursts Hunting Query template version 1.0.0",
+        "description": "Azure Kubernetes Service (AKS) - Recommended hunt: Anonymous or failed API authentication spikes Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject5').huntingQueryVersion5]",
@@ -15785,18 +15829,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Azure App Service and Azure Functions - Recommended hunt: Function App error or critical bursts",
+                "displayName": "Azure Kubernetes Service (AKS) - Recommended hunt: Anonymous or failed API authentication spikes",
                 "category": "Hunting Queries",
-                "query": "FunctionAppLogs\n| where TimeGenerated > ago(24h)\n| where Level in (\"Error\", \"Critical\")\n| summarize Errors = count(), SampleMessages = make_set(Message, 5) by FunctionName, _ResourceId\n| order by Errors desc",
+                "query": "AKSAuditAdmin\n| where TimeGenerated > ago(7d)\n| extend ResponseCode = toint(ResponseStatus.code), Username = tostring(User.username)\n| where ResponseCode in (401, 403)\n| summarize Attempts = count(), Targets = make_set(tostring(ObjectRef.resource), 10)\n    by Username, SourceIp = tostring(SourceIps[0]), ResponseCode, Cluster = _ResourceId\n| where Attempts >= 20\n| order by Attempts desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Recommended hunt: Function App error or critical bursts.** Sudden spikes in Error or Critical rows in FunctionAppLogs often reveal malformed payload probing or broken/abused HTTP triggers: Source guide: azure/app-service-functions/README.md."
+                    "value": "- **Recommended hunt: Anonymous or failed API authentication spikes.** Hunt AKSAuditAdmin for 401 and 403 bursts indicating probing or misconfigured/stolen service account tokens: Source guide: azure/aks/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Discovery"
+                    "value": "PrivilegeEscalation"
                   }
                 ]
               }
@@ -15835,7 +15879,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject5')._huntingQuerycontentId5]",
         "contentKind": "HuntingQuery",
-        "displayName": "Azure App Service and Azure Functions - Recommended hunt: Function App error or critical bursts",
+        "displayName": "Azure Kubernetes Service (AKS) - Recommended hunt: Anonymous or failed API authentication spikes",
         "contentProductId": "[variables('huntingQueryObject5')._huntingQuerycontentProductId5]",
         "id": "[variables('huntingQueryObject5')._huntingQuerycontentProductId5]",
         "version": "[variables('huntingQueryObject5').huntingQueryVersion5]"
@@ -15851,7 +15895,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Azure Activity (control plane) - Callers generating high volumes of failed ARM operations (reconnaissance) Hunting Query template version 1.0.0",
+        "description": "Azure App Service and Azure Functions - Recommended hunt: IP restriction denials spike Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject6').huntingQueryVersion6]",
@@ -15865,18 +15909,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Azure Activity (control plane) - Callers generating high volumes of failed ARM operations (reconnaissance)",
+                "displayName": "Azure App Service and Azure Functions - Recommended hunt: IP restriction denials spike",
                 "category": "Hunting Queries",
-                "query": "// Hunt: Callers generating high volumes of failed ARM operations (reconnaissance)\nAzureActivity\n| where TimeGenerated > ago(1d)\n| where ActivityStatusValue =~ \"Failed\"\n| summarize FailedOps = count(), DistinctOps = dcount(OperationNameValue),\n            SampleOps = make_set(OperationNameValue, 10) by Caller, CallerIpAddress\n| where FailedOps >= 25 and DistinctOps >= 5\n| order by FailedOps desc",
+                "query": "AppServiceIPSecAuditLogs\n| where TimeGenerated > ago(7d)\n| where Result =~ \"Denied\"\n| summarize DeniedCount = count(), Hosts = make_set(CsHost, 10) by CIp, _ResourceId\n| where DeniedCount >= 50\n| order by DeniedCount desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Failed ARM operations burst.** Hunt for callers hitting repeated AuthorizationFailed errors across multiple subscriptions, which often signals post-compromise Azure enumeration. Source guide: azure/azure-activity/README.md."
+                    "value": "- **Recommended hunt: IP restriction denials spike.** Hunt AppServiceIPSecAuditLogs for IPs repeatedly denied by access restrictions (scanning or attempting to reach private/internal web apps): Source guide: azure/app-service-functions/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Reconnaissance"
+                    "value": "Discovery"
                   }
                 ]
               }
@@ -15915,7 +15959,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject6')._huntingQuerycontentId6]",
         "contentKind": "HuntingQuery",
-        "displayName": "Azure Activity (control plane) - Callers generating high volumes of failed ARM operations (reconnaissance)",
+        "displayName": "Azure App Service and Azure Functions - Recommended hunt: IP restriction denials spike",
         "contentProductId": "[variables('huntingQueryObject6')._huntingQuerycontentProductId6]",
         "id": "[variables('huntingQueryObject6')._huntingQuerycontentProductId6]",
         "version": "[variables('huntingQueryObject6').huntingQueryVersion6]"
@@ -15931,7 +15975,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Azure SQL Database and Managed Instance - Recommended hunt: Microsoft support operations review Hunting Query template version 1.0.0",
+        "description": "Azure App Service and Azure Functions - Recommended hunt: Function App error or critical bursts Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject7').huntingQueryVersion7]",
@@ -15945,14 +15989,14 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Azure SQL Database and Managed Instance - Recommended hunt: Microsoft support operations review",
+                "displayName": "Azure App Service and Azure Functions - Recommended hunt: Function App error or critical bursts",
                 "category": "Hunting Queries",
-                "query": "AzureDiagnostics\n| where TimeGenerated > ago(7d)\n| where Category == \"DevOpsOperationsAudit\"\n| project TimeGenerated, Resource, database_name_s, client_ip_s, action_name_s, statement_s\n| order by TimeGenerated desc",
+                "query": "FunctionAppLogs\n| where TimeGenerated > ago(24h)\n| where Level in (\"Error\", \"Critical\")\n| summarize Errors = count(), SampleMessages = make_set(Message, 5) by FunctionName, _ResourceId\n| order by Errors desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Recommended hunt: Microsoft support operations review.** Run weekly to confirm every DevOpsOperationsAudit row ties back to an open support ticket: Source guide: azure/azure-sql/README.md."
+                    "value": "- **Recommended hunt: Function App error or critical bursts.** Sudden spikes in Error or Critical rows in FunctionAppLogs often reveal malformed payload probing or broken/abused HTTP triggers: Source guide: azure/app-service-functions/README.md."
                   },
                   {
                     "name": "tactics",
@@ -15995,7 +16039,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject7')._huntingQuerycontentId7]",
         "contentKind": "HuntingQuery",
-        "displayName": "Azure SQL Database and Managed Instance - Recommended hunt: Microsoft support operations review",
+        "displayName": "Azure App Service and Azure Functions - Recommended hunt: Function App error or critical bursts",
         "contentProductId": "[variables('huntingQueryObject7')._huntingQuerycontentProductId7]",
         "id": "[variables('huntingQueryObject7')._huntingQuerycontentProductId7]",
         "version": "[variables('huntingQueryObject7').huntingQueryVersion7]"
@@ -16011,7 +16055,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Defender for Cloud - Regulatory compliance controls that regressed to Failed in the last 7 days Hunting Query template version 1.0.0",
+        "description": "Azure Activity (control plane) - Callers generating high volumes of failed ARM operations (reconnaissance) Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject8').huntingQueryVersion8]",
@@ -16025,18 +16069,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Defender for Cloud - Regulatory compliance controls that regressed to Failed in the last 7 days",
+                "displayName": "Azure Activity (control plane) - Callers generating high volumes of failed ARM operations (reconnaissance)",
                 "category": "Hunting Queries",
-                "query": "// Hunt: Regulatory compliance controls that regressed to Failed in the last 7 days\nSecurityRegulatoryCompliance\n| where TimeGenerated > ago(7d)\n| summarize arg_max(TimeGenerated, State, FailedResources) by ComplianceStandard, ComplianceControl\n| where State =~ \"Failed\" and FailedResources > 0\n| order by FailedResources desc",
+                "query": "// Hunt: Callers generating high volumes of failed ARM operations (reconnaissance)\nAzureActivity\n| where TimeGenerated > ago(1d)\n| where ActivityStatusValue =~ \"Failed\"\n| summarize FailedOps = count(), DistinctOps = dcount(OperationNameValue),\n            SampleOps = make_set(OperationNameValue, 10) by Caller, CallerIpAddress\n| where FailedOps >= 25 and DistinctOps >= 5\n| order by FailedOps desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Compliance drift by standard.** Group SecurityRegulatoryCompliance by ComplianceStandard and State over 30 days to spot controls moving from Passed to Failed. Source guide: azure/defender-for-cloud/README.md."
+                    "value": "- **Failed ARM operations burst.** Hunt for callers hitting repeated AuthorizationFailed errors across multiple subscriptions, which often signals post-compromise Azure enumeration. Source guide: azure/azure-activity/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Discovery"
+                    "value": "Reconnaissance"
                   }
                 ]
               }
@@ -16075,7 +16119,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject8')._huntingQuerycontentId8]",
         "contentKind": "HuntingQuery",
-        "displayName": "Defender for Cloud - Regulatory compliance controls that regressed to Failed in the last 7 days",
+        "displayName": "Azure Activity (control plane) - Callers generating high volumes of failed ARM operations (reconnaissance)",
         "contentProductId": "[variables('huntingQueryObject8')._huntingQuerycontentProductId8]",
         "id": "[variables('huntingQueryObject8')._huntingQuerycontentProductId8]",
         "version": "[variables('huntingQueryObject8').huntingQueryVersion8]"
@@ -16091,7 +16135,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Azure Key Vault - Human users reading secrets in production vaults over the last 7 days Hunting Query template version 1.0.0",
+        "description": "Azure SQL Database and Managed Instance - Recommended hunt: Microsoft support operations review Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject9').huntingQueryVersion9]",
@@ -16105,14 +16149,14 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Azure Key Vault - Human users reading secrets in production vaults over the last 7 days",
+                "displayName": "Azure SQL Database and Managed Instance - Recommended hunt: Microsoft support operations review",
                 "category": "Hunting Queries",
-                "query": "// Hunt: Human users reading secrets in production vaults over the last 7 days\n// ASSUMPTION: Production vault names include \"prod\" and Identity JSON contains claim.upn.\nAZKVAuditLogs\n| where TimeGenerated > ago(7d)\n| where OperationName == \"SecretGet\"\n| where _ResourceId has \"prod\"\n| extend UserUpn = tostring(parse_json(Identity).claim.upn)\n| where isnotempty(UserUpn)\n| summarize Reads = count(), DistinctSecrets = dcount(RequestUri),\n            IPs = make_set(CallerIpAddress, 5) by UserUpn, _ResourceId\n| order by DistinctSecrets desc",
+                "query": "AzureDiagnostics\n| where TimeGenerated > ago(7d)\n| where Category == \"DevOpsOperationsAudit\"\n| project TimeGenerated, Resource, database_name_s, client_ip_s, action_name_s, statement_s\n| order by TimeGenerated desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Vaults without recent logs.** Diff your Azure Resource Graph list of microsoft.keyvault/vaults against distinct _ResourceId values in AZKVAuditLogs and AzureDiagnostics to catch newly deployed vaults missing diagnostic settings. Source guide: azure/key-vault/README.md."
+                    "value": "- **Recommended hunt: Microsoft support operations review.** Run weekly to confirm every DevOpsOperationsAudit row ties back to an open support ticket: Source guide: azure/azure-sql/README.md."
                   },
                   {
                     "name": "tactics",
@@ -16155,7 +16199,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject9')._huntingQuerycontentId9]",
         "contentKind": "HuntingQuery",
-        "displayName": "Azure Key Vault - Human users reading secrets in production vaults over the last 7 days",
+        "displayName": "Azure SQL Database and Managed Instance - Recommended hunt: Microsoft support operations review",
         "contentProductId": "[variables('huntingQueryObject9')._huntingQuerycontentProductId9]",
         "id": "[variables('huntingQueryObject9')._huntingQuerycontentProductId9]",
         "version": "[variables('huntingQueryObject9').huntingQueryVersion9]"
@@ -16171,7 +16215,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Azure Storage - Top outbound data transfers by caller IP and authentication method over 7 days Hunting Query template version 1.0.0",
+        "description": "Defender for Cloud - Regulatory compliance controls that regressed to Failed in the last 7 days Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject10').huntingQueryVersion10]",
@@ -16185,18 +16229,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Azure Storage - Top outbound data transfers by caller IP and authentication method over 7 days",
+                "displayName": "Defender for Cloud - Regulatory compliance controls that regressed to Failed in the last 7 days",
                 "category": "Hunting Queries",
-                "query": "// Hunt: Top outbound data transfers by caller IP and authentication method over 7 days\nStorageBlobLogs\n| where TimeGenerated > ago(7d)\n| where Category == \"StorageRead\" and StatusCode == 200\n| summarize TotalMB = round(sum(ResponseBodySize) / 1048576.0, 2),\n            Reads = count()\n            by AccountName, AuthenticationType, CallerIpAddress\n| where TotalMB >= 500\n| order by TotalMB desc\n| take 50",
+                "query": "// Hunt: Regulatory compliance controls that regressed to Failed in the last 7 days\nSecurityRegulatoryCompliance\n| where TimeGenerated > ago(7d)\n| summarize arg_max(TimeGenerated, State, FailedResources) by ComplianceStandard, ComplianceControl\n| where State =~ \"Failed\" and FailedResources > 0\n| order by FailedResources desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Account key usage audit.** List every storage account still seeing AuthenticationType == \"AccountKey\" so platform teams can migrate apps to Entra ID managed identities and disable shared key access. Source guide: azure/storage/README.md."
+                    "value": "- **Compliance drift by standard.** Group SecurityRegulatoryCompliance by ComplianceStandard and State over 30 days to spot controls moving from Passed to Failed. Source guide: azure/defender-for-cloud/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Exfiltration"
+                    "value": "Discovery"
                   }
                 ]
               }
@@ -16235,7 +16279,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject10')._huntingQuerycontentId10]",
         "contentKind": "HuntingQuery",
-        "displayName": "Azure Storage - Top outbound data transfers by caller IP and authentication method over 7 days",
+        "displayName": "Defender for Cloud - Regulatory compliance controls that regressed to Failed in the last 7 days",
         "contentProductId": "[variables('huntingQueryObject10')._huntingQuerycontentProductId10]",
         "id": "[variables('huntingQueryObject10')._huntingQuerycontentProductId10]",
         "version": "[variables('huntingQueryObject10').huntingQueryVersion10]"
@@ -16251,7 +16295,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Defender for Cloud Apps - Events MDCA enrichment flagged as uncommon for the user Hunting Query template version 1.0.0",
+        "description": "Azure Key Vault - Human users reading secrets in production vaults over the last 7 days Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject11').huntingQueryVersion11]",
@@ -16265,14 +16309,14 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Defender for Cloud Apps - Events MDCA enrichment flagged as uncommon for the user",
+                "displayName": "Azure Key Vault - Human users reading secrets in production vaults over the last 7 days",
                 "category": "Hunting Queries",
-                "query": "// HUNT - Events MDCA enrichment flagged as uncommon for the user\n// ASSUMPTION: per the schema doc, low-value events have an empty value and clean\n// high-value events have an empty list, so this filter keeps only genuine anomalies.\nCloudAppEvents\n| where TimeGenerated > ago(1d)\n| where isnotempty(UncommonForUser) and tostring(UncommonForUser) != \"[]\"\n| project TimeGenerated, AccountDisplayName, Application, ActionType, ObjectName, UncommonForUser\n| take 100",
+                "query": "// Hunt: Human users reading secrets in production vaults over the last 7 days\n// ASSUMPTION: Production vault names include \"prod\" and Identity JSON contains claim.upn.\nAZKVAuditLogs\n| where TimeGenerated > ago(7d)\n| where OperationName == \"SecretGet\"\n| where _ResourceId has \"prod\"\n| extend UserUpn = tostring(parse_json(Identity).claim.upn)\n| where isnotempty(UserUpn)\n| summarize Reads = count(), DistinctSecrets = dcount(RequestUri),\n            IPs = make_set(CallerIpAddress, 5) by UserUpn, _ResourceId\n| order by DistinctSecrets desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "| Uncommon events hunting query | Custom, from the table schema | See below | Source guide: cloud-apps/defender-for-cloud-apps/README.md."
+                    "value": "- **Vaults without recent logs.** Diff your Azure Resource Graph list of microsoft.keyvault/vaults against distinct _ResourceId values in AZKVAuditLogs and AzureDiagnostics to catch newly deployed vaults missing diagnostic settings. Source guide: azure/key-vault/README.md."
                   },
                   {
                     "name": "tactics",
@@ -16315,7 +16359,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject11')._huntingQuerycontentId11]",
         "contentKind": "HuntingQuery",
-        "displayName": "Defender for Cloud Apps - Events MDCA enrichment flagged as uncommon for the user",
+        "displayName": "Azure Key Vault - Human users reading secrets in production vaults over the last 7 days",
         "contentProductId": "[variables('huntingQueryObject11')._huntingQuerycontentProductId11]",
         "id": "[variables('huntingQueryObject11')._huntingQuerycontentProductId11]",
         "version": "[variables('huntingQueryObject11').huntingQueryVersion11]"
@@ -16331,7 +16375,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Purview Information Protection - Failed auto-labelling or manual label applications in OfficeActivity Hunting Query template version 1.0.0",
+        "description": "Azure Storage - Top outbound data transfers by caller IP and authentication method over 7 days Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject12').huntingQueryVersion12]",
@@ -16345,18 +16389,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Purview Information Protection - Failed auto-labelling or manual label applications in OfficeActivity",
+                "displayName": "Azure Storage - Top outbound data transfers by caller IP and authentication method over 7 days",
                 "category": "Hunting Queries",
-                "query": "OfficeActivity\n| where TimeGenerated > ago(7d)\n| where Operation in (\"FileSensitivityLabelApplyFailed\", \"FileSensitivityLabelChangeFailed\", \"FileSensitivityLabelRemoveFailed\")\n| summarize Failures = count() by Operation, OfficeWorkload, UserId\n| order by Failures desc",
+                "query": "// Hunt: Top outbound data transfers by caller IP and authentication method over 7 days\nStorageBlobLogs\n| where TimeGenerated > ago(7d)\n| where Category == \"StorageRead\" and StatusCode == 200\n| summarize TotalMB = round(sum(ResponseBodySize) / 1048576.0, 2),\n            Reads = count()\n            by AccountName, AuthenticationType, CallerIpAddress\n| where TotalMB >= 500\n| order by TotalMB desc\n| take 50",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Failed auto-labelling or manual label applications in OfficeActivity** (catches broken policies or files evading encryption): Source guide: data-security/information-protection/README.md."
+                    "value": "- **Account key usage audit.** List every storage account still seeing AuthenticationType == \"AccountKey\" so platform teams can migrate apps to Entra ID managed identities and disable shared key access. Source guide: azure/storage/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Discovery"
+                    "value": "Exfiltration"
                   }
                 ]
               }
@@ -16395,7 +16439,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject12')._huntingQuerycontentId12]",
         "contentKind": "HuntingQuery",
-        "displayName": "Purview Information Protection - Failed auto-labelling or manual label applications in OfficeActivity",
+        "displayName": "Azure Storage - Top outbound data transfers by caller IP and authentication method over 7 days",
         "contentProductId": "[variables('huntingQueryObject12')._huntingQuerycontentProductId12]",
         "id": "[variables('huntingQueryObject12')._huntingQuerycontentProductId12]",
         "version": "[variables('huntingQueryObject12').huntingQueryVersion12]"
@@ -16411,7 +16455,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Purview Information Protection - Top applications and workloads interacting with labelled items in MicrosoftPurviewInformatio... Hunting Query template version 1.0.0",
+        "description": "Defender for Cloud Apps - Events MDCA enrichment flagged as uncommon for the user Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject13').huntingQueryVersion13]",
@@ -16425,14 +16469,14 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Purview Information Protection - Top applications and workloads interacting with labelled items in MicrosoftPurviewInformatio...",
+                "displayName": "Defender for Cloud Apps - Events MDCA enrichment flagged as uncommon for the user",
                 "category": "Hunting Queries",
-                "query": "MicrosoftPurviewInformationProtection\n| where TimeGenerated > ago(7d)\n| summarize Events = count(), Users = dcount(UserId) by Workload, Application, LabelEventType, ResultStatus\n| order by Events desc",
+                "query": "// HUNT - Events MDCA enrichment flagged as uncommon for the user\n// ASSUMPTION: per the schema doc, low-value events have an empty value and clean\n// high-value events have an empty list, so this filter keeps only genuine anomalies.\nCloudAppEvents\n| where TimeGenerated > ago(1d)\n| where isnotempty(UncommonForUser) and tostring(UncommonForUser) != \"[]\"\n| project TimeGenerated, AccountDisplayName, Application, ActionType, ObjectName, UncommonForUser\n| take 100",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Top applications and workloads interacting with labelled items in MicrosoftPurviewInformationProtection**: Source guide: data-security/information-protection/README.md."
+                    "value": "| Uncommon events hunting query | Custom, from the table schema | See below | Source guide: cloud-apps/defender-for-cloud-apps/README.md."
                   },
                   {
                     "name": "tactics",
@@ -16475,7 +16519,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject13')._huntingQuerycontentId13]",
         "contentKind": "HuntingQuery",
-        "displayName": "Purview Information Protection - Top applications and workloads interacting with labelled items in MicrosoftPurviewInformatio...",
+        "displayName": "Defender for Cloud Apps - Events MDCA enrichment flagged as uncommon for the user",
         "contentProductId": "[variables('huntingQueryObject13')._huntingQuerycontentProductId13]",
         "id": "[variables('huntingQueryObject13')._huntingQuerycontentProductId13]",
         "version": "[variables('huntingQueryObject13').huntingQueryVersion13]"
@@ -16491,7 +16535,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Azure DevOps - PATs used from 3 or more distinct IPs inside 24 hours Hunting Query template version 1.0.0",
+        "description": "Purview Information Protection - Failed auto-labelling or manual label applications in OfficeActivity Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject14').huntingQueryVersion14]",
@@ -16505,14 +16549,14 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Azure DevOps - PATs used from 3 or more distinct IPs inside 24 hours",
+                "displayName": "Purview Information Protection - Failed auto-labelling or manual label applications in OfficeActivity",
                 "category": "Hunting Queries",
-                "query": "// Hunt: PATs used from 3 or more distinct IPs inside 24 hours\nAzureDevOpsAuditing\n| where TimeGenerated > ago(1d)\n| where AuthenticationMechanism has \"PAT\"\n| summarize DistinctIPs = dcount(IpAddress),\n            IPs = make_set(IpAddress, 10),\n            UserAgents = make_set(UserAgent, 5),\n            Operations = make_set(OperationName, 10)\n            by ActorUPN\n| where DistinctIPs >= 3\n| order by DistinctIPs desc",
+                "query": "OfficeActivity\n| where TimeGenerated > ago(7d)\n| where Operation in (\"FileSensitivityLabelApplyFailed\", \"FileSensitivityLabelChangeFailed\", \"FileSensitivityLabelRemoveFailed\")\n| summarize Failures = count() by Operation, OfficeWorkload, UserId\n| order by Failures desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **PAT authentication from multiple IPs or unusual user agents.** Spot shared or leaked developer PATs being replayed from outside corporate egress ranges. Source guide: devops/azure-devops/README.md."
+                    "value": "- **Failed auto-labelling or manual label applications in OfficeActivity** (catches broken policies or files evading encryption): Source guide: data-security/information-protection/README.md."
                   },
                   {
                     "name": "tactics",
@@ -16555,7 +16599,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject14')._huntingQuerycontentId14]",
         "contentKind": "HuntingQuery",
-        "displayName": "Azure DevOps - PATs used from 3 or more distinct IPs inside 24 hours",
+        "displayName": "Purview Information Protection - Failed auto-labelling or manual label applications in OfficeActivity",
         "contentProductId": "[variables('huntingQueryObject14')._huntingQuerycontentProductId14]",
         "id": "[variables('huntingQueryObject14')._huntingQuerycontentProductId14]",
         "version": "[variables('huntingQueryObject14').huntingQueryVersion14]"
@@ -16571,7 +16615,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "GitHub (Enterprise Cloud) - First-time actors creating SSH keys or deploy keys in the last 24h Hunting Query template version 1.0.0",
+        "description": "Purview Information Protection - Top applications and workloads interacting with labelled items in MicrosoftPurviewInformatio... Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject15').huntingQueryVersion15]",
@@ -16585,18 +16629,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "GitHub (Enterprise Cloud) - First-time actors creating SSH keys or deploy keys in the last 24h",
+                "displayName": "Purview Information Protection - Top applications and workloads interacting with labelled items in MicrosoftPurviewInformatio...",
                 "category": "Hunting Queries",
-                "query": "// Hunt: First-time actors creating SSH keys or deploy keys in the last 24h\nlet historical_actors = GitHubAuditData\n    | where TimeGenerated between (ago(30d) .. ago(1d))\n    | where Action in~ (\"public_key.create\", \"repo.add_deploy_key\")\n    | distinct Actor;\nGitHubAuditData\n| where TimeGenerated > ago(1d)\n| where Action in~ (\"public_key.create\", \"repo.add_deploy_key\")\n| where Actor !in (historical_actors)\n| project TimeGenerated, Actor, ActorIp, Country, Org, Repo, Action",
+                "query": "MicrosoftPurviewInformationProtection\n| where TimeGenerated > ago(7d)\n| summarize Events = count(), Users = dcount(UserId) by Workload, Application, LabelEventType, ResultStatus\n| order by Events desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **GitHub Actions OIDC / federated credential abuse.** Correlate GitHub workflow runs and environment edits with AADServicePrincipalSignInLogs in Entra ID to spot unauthorised cloud deployments from rogue branches. Source guide: devops/github/README.md."
+                    "value": "- **Top applications and workloads interacting with labelled items in MicrosoftPurviewInformationProtection**: Source guide: data-security/information-protection/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "PrivilegeEscalation"
+                    "value": "Discovery"
                   }
                 ]
               }
@@ -16635,7 +16679,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject15')._huntingQuerycontentId15]",
         "contentKind": "HuntingQuery",
-        "displayName": "GitHub (Enterprise Cloud) - First-time actors creating SSH keys or deploy keys in the last 24h",
+        "displayName": "Purview Information Protection - Top applications and workloads interacting with labelled items in MicrosoftPurviewInformatio...",
         "contentProductId": "[variables('huntingQueryObject15')._huntingQuerycontentProductId15]",
         "id": "[variables('huntingQueryObject15')._huntingQuerycontentProductId15]",
         "version": "[variables('huntingQueryObject15').huntingQueryVersion15]"
@@ -16651,7 +16695,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Intune - Confirm with a sample before relying on the join. Hunting Query template version 1.0.0",
+        "description": "Azure DevOps - PATs used from 3 or more distinct IPs inside 24 hours Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject16').huntingQueryVersion16]",
@@ -16665,14 +16709,14 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Intune - Confirm with a sample before relying on the join.",
+                "displayName": "Azure DevOps - PATs used from 3 or more distinct IPs inside 24 hours",
                 "category": "Hunting Queries",
-                "query": "// ASSUMPTION: Identity holds the actor's UPN, matching SigninLogs UserPrincipalName.\n// Confirm with a sample before relying on the join.\nlet risky = SigninLogs\n    | where TimeGenerated > ago(1d)\n    | where RiskLevelDuringSignIn in (\"medium\", \"high\")\n    | summarize RiskySignIn = max(TimeGenerated) by UserPrincipalName = tolower(UserPrincipalName);\nIntuneAuditLogs\n| where TimeGenerated > ago(1d)\n| extend UserPrincipalName = tolower(Identity)\n| join kind=inner risky on UserPrincipalName\n| where TimeGenerated > RiskySignIn\n| project TimeGenerated, OperationName, Identity, RiskySignIn",
+                "query": "// Hunt: PATs used from 3 or more distinct IPs inside 24 hours\nAzureDevOpsAuditing\n| where TimeGenerated > ago(1d)\n| where AuthenticationMechanism has \"PAT\"\n| summarize DistinctIPs = dcount(IpAddress),\n            IPs = make_set(IpAddress, 10),\n            UserAgents = make_set(UserAgent, 5),\n            Operations = make_set(OperationName, 10)\n            by ActorUPN\n| where DistinctIPs >= 3\n| order by DistinctIPs desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Risky sign-in then remote action.** Join Entra ID risk to the next Intune action by the same account. Needs Entra ID P2 for risk fields. Source guide: endpoint/intune/README.md."
+                    "value": "- **PAT authentication from multiple IPs or unusual user agents.** Spot shared or leaked developer PATs being replayed from outside corporate egress ranges. Source guide: devops/azure-devops/README.md."
                   },
                   {
                     "name": "tactics",
@@ -16715,7 +16759,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject16')._huntingQuerycontentId16]",
         "contentKind": "HuntingQuery",
-        "displayName": "Intune - Confirm with a sample before relying on the join.",
+        "displayName": "Azure DevOps - PATs used from 3 or more distinct IPs inside 24 hours",
         "contentProductId": "[variables('huntingQueryObject16')._huntingQuerycontentProductId16]",
         "id": "[variables('huntingQueryObject16')._huntingQuerycontentProductId16]",
         "version": "[variables('huntingQueryObject16').huntingQueryVersion16]"
@@ -16731,7 +16775,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Entra ID (sign-in, audit and Graph activity logs) - Risky sign-in then admin action Hunting Query template version 1.0.0",
+        "description": "GitHub (Enterprise Cloud) - First-time actors creating SSH keys or deploy keys in the last 24h Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject17').huntingQueryVersion17]",
@@ -16745,18 +16789,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Entra ID (sign-in, audit and Graph activity logs) - Risky sign-in then admin action",
+                "displayName": "GitHub (Enterprise Cloud) - First-time actors creating SSH keys or deploy keys in the last 24h",
                 "category": "Hunting Queries",
-                "query": "let risky = SigninLogs\n    | where TimeGenerated > ago(1d)\n    | where RiskLevelDuringSignIn in (\"medium\", \"high\")\n    | summarize RiskySignIn = max(TimeGenerated) by UserPrincipalName = tolower(UserPrincipalName);\nAuditLogs\n| where TimeGenerated > ago(1d)\n| extend Actor = tostring(InitiatedBy.user.userPrincipalName)\n| extend UserPrincipalName = tolower(Actor)\n| join kind=inner risky on UserPrincipalName\n| where TimeGenerated > RiskySignIn\n| project TimeGenerated, OperationName, Actor, RiskySignIn",
+                "query": "// Hunt: First-time actors creating SSH keys or deploy keys in the last 24h\nlet historical_actors = GitHubAuditData\n    | where TimeGenerated between (ago(30d) .. ago(1d))\n    | where Action in~ (\"public_key.create\", \"repo.add_deploy_key\")\n    | distinct Actor;\nGitHubAuditData\n| where TimeGenerated > ago(1d)\n| where Action in~ (\"public_key.create\", \"repo.add_deploy_key\")\n| where Actor !in (historical_actors)\n| project TimeGenerated, Actor, ActorIp, Country, Org, Repo, Action",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "- **Risky sign-in then admin action.** Join risk-flagged sign-ins to the next AuditLogs change by the same account. Needs Entra ID P2 for populated risk fields. Source guide: identity/entra-id/README.md."
+                    "value": "- **GitHub Actions OIDC / federated credential abuse.** Correlate GitHub workflow runs and environment edits with AADServicePrincipalSignInLogs in Entra ID to spot unauthorised cloud deployments from rogue branches. Source guide: devops/github/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Discovery"
+                    "value": "PrivilegeEscalation"
                   }
                 ]
               }
@@ -16795,7 +16839,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject17')._huntingQuerycontentId17]",
         "contentKind": "HuntingQuery",
-        "displayName": "Entra ID (sign-in, audit and Graph activity logs) - Risky sign-in then admin action",
+        "displayName": "GitHub (Enterprise Cloud) - First-time actors creating SSH keys or deploy keys in the last 24h",
         "contentProductId": "[variables('huntingQueryObject17')._huntingQuerycontentProductId17]",
         "id": "[variables('huntingQueryObject17')._huntingQuerycontentProductId17]",
         "version": "[variables('huntingQueryObject17').huntingQueryVersion17]"
@@ -16811,7 +16855,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Sentinel Health - Data connector health summary over 7 days Hunting Query template version 1.0.0",
+        "description": "Intune - Confirm with a sample before relying on the join. Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject18').huntingQueryVersion18]",
@@ -16825,22 +16869,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Sentinel Health - Data connector health summary over 7 days",
+                "displayName": "Intune - Confirm with a sample before relying on the join.",
                 "category": "Hunting Queries",
-                "query": "// Connector health at a glance over a week\nSentinelHealth\n| where TimeGenerated > ago(7d)\n| where SentinelResourceType == 'DataConnector'\n| summarize Events = count(),\n            Failures = countif(Status == 'Failure'),\n            Latest = arg_max(TimeGenerated, Status)\n    by Connector = SentinelResourceName\n| order by Failures desc",
+                "query": "// ASSUMPTION: Identity holds the actor's UPN, matching SigninLogs UserPrincipalName.\n// Confirm with a sample before relying on the join.\nlet risky = SigninLogs\n    | where TimeGenerated > ago(1d)\n    | where RiskLevelDuringSignIn in (\"medium\", \"high\")\n    | summarize RiskySignIn = max(TimeGenerated) by UserPrincipalName = tolower(UserPrincipalName);\nIntuneAuditLogs\n| where TimeGenerated > ago(1d)\n| extend UserPrincipalName = tolower(Identity)\n| join kind=inner risky on UserPrincipalName\n| where TimeGenerated > RiskySignIn\n| project TimeGenerated, OperationName, Identity, RiskySignIn",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "Summarises data connector polling volume and failure counts over the last 7 days in SentinelHealth. Source guide: docs/sentinel-health.md."
+                    "value": "- **Risky sign-in then remote action.** Join Entra ID risk to the next Intune action by the same account. Needs Entra ID P2 for risk fields. Source guide: endpoint/intune/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "DefenseEvasion"
-                  },
-                  {
-                    "name": "techniques",
-                    "value": "T1562.008"
+                    "value": "Discovery"
                   }
                 ]
               }
@@ -16879,7 +16919,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject18')._huntingQuerycontentId18]",
         "contentKind": "HuntingQuery",
-        "displayName": "Sentinel Health - Data connector health summary over 7 days",
+        "displayName": "Intune - Confirm with a sample before relying on the join.",
         "contentProductId": "[variables('huntingQueryObject18')._huntingQuerycontentProductId18]",
         "id": "[variables('huntingQueryObject18')._huntingQuerycontentProductId18]",
         "version": "[variables('huntingQueryObject18').huntingQueryVersion18]"
@@ -16895,7 +16935,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Sentinel Audit - Users querying sensitive security tables Hunting Query template version 1.0.0",
+        "description": "Entra Agent ID - agents acting on behalf of people Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject19').huntingQueryVersion19]",
@@ -16909,22 +16949,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Sentinel Audit - Users querying sensitive security tables",
+                "displayName": "Entra Agent ID - agents acting on behalf of people",
                 "category": "Hunting Queries",
-                "query": "// Who queried the most sensitive tables this week\nLAQueryLogs\n| where TimeGenerated > ago(7d)\n| where QueryText has_any ('SigninLogs', 'SecurityEvent', 'SentinelAudit')\n| summarize Queries = count(), LastRun = max(TimeGenerated) by AADEmail, RequestClientApp\n| order by Queries desc",
+                "query": "// Hunt: agents acting on behalf of people\nAADNonInteractiveUserSignInLogs\n| where TimeGenerated > ago(7d)\n| extend AgentInfo = parse_json(Agent)\n| where tostring(AgentInfo.agentType) =~ \"agenticAppInstance\" and tostring(AgentInfo.agentSubjectType) !~ \"agentIDuser\"\n| where ResultType == \"0\"\n| summarize SignIns = count(), People = dcount(UserPrincipalName), Resources = make_set(ResourceDisplayName, 25), LastSeen = max(TimeGenerated) by AppDisplayName, AppId, Blueprint = tostring(AgentInfo.parentAppId)\n| order by People desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "Hunts LAQueryLogs for users querying high-sensitivity security tables such as SigninLogs, SecurityEvent and SentinelAudit. Source guide: docs/sentinel-health.md."
+                    "value": "Lists the agents using a person's access, and what they reached. Source guide: identity/entra-agent-id/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Discovery,Collection"
-                  },
-                  {
-                    "name": "techniques",
-                    "value": "T1087"
+                    "value": "Discovery"
                   }
                 ]
               }
@@ -16963,7 +16999,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject19')._huntingQuerycontentId19]",
         "contentKind": "HuntingQuery",
-        "displayName": "Sentinel Audit - Users querying sensitive security tables",
+        "displayName": "Entra Agent ID - agents acting on behalf of people",
         "contentProductId": "[variables('huntingQueryObject19')._huntingQuerycontentProductId19]",
         "id": "[variables('huntingQueryObject19')._huntingQuerycontentProductId19]",
         "version": "[variables('huntingQueryObject19').huntingQueryVersion19]"
@@ -16979,7 +17015,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Sentinel Audit - Failed or extremely slow workspace queries Hunting Query template version 1.0.0",
+        "description": "Entra Agent ID - write calls made with an agent's token Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject20').huntingQueryVersion20]",
@@ -16993,22 +17029,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Sentinel Audit - Failed or extremely slow workspace queries",
+                "displayName": "Entra Agent ID - write calls made with an agent's token",
                 "category": "Hunting Queries",
-                "query": "// Failed or extremely slow queries\nLAQueryLogs\n| where TimeGenerated > ago(7d)\n| where ResponseCode != 200 or ResponseDurationMs > 300000\n| project TimeGenerated, AADEmail, ResponseCode, ResponseDurationMs, RequestClientApp, QueryText",
+                "query": "// Hunt: write calls made with an agent's token\nlet AgentTokens = AADServicePrincipalSignInLogs\n    | where TimeGenerated > ago(1d)\n    | extend AgentInfo = parse_json(Agent)\n    | where tostring(AgentInfo.agentType) =~ \"agenticAppInstance\"\n    | project UniqueTokenIdentifier, ServicePrincipalName, SignInIP = IPAddress;\nMicrosoftGraphActivityLogs\n| where TimeGenerated > ago(1d)\n| where RequestMethod in (\"POST\", \"PATCH\", \"PUT\", \"DELETE\")\n| join kind=inner AgentTokens on $left.SignInActivityId == $right.UniqueTokenIdentifier\n| summarize Calls = count(), Failures = countif(ResponseStatusCode >= 400), Endpoints = make_set(tostring(split(RequestUri, \"?\")[0]), 25) by ServicePrincipalName, RequestMethod, SignInIP\n| order by Calls desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "Finds failed queries (ResponseCode != 200) or queries taking over 5 minutes in LAQueryLogs. Source guide: docs/sentinel-health.md."
+                    "value": "Follows an agent's sign-ins to the write calls made with those tokens. Source guide: identity/entra-agent-id/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Impact"
-                  },
-                  {
-                    "name": "techniques",
-                    "value": "T1499"
+                    "value": "Discovery"
                   }
                 ]
               }
@@ -17047,7 +17079,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject20')._huntingQuerycontentId20]",
         "contentKind": "HuntingQuery",
-        "displayName": "Sentinel Audit - Failed or extremely slow workspace queries",
+        "displayName": "Entra Agent ID - write calls made with an agent's token",
         "contentProductId": "[variables('huntingQueryObject20')._huntingQuerycontentProductId20]",
         "id": "[variables('huntingQueryObject20')._huntingQuerycontentProductId20]",
         "version": "[variables('huntingQueryObject20').huntingQueryVersion20]"
@@ -17063,7 +17095,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Sentinel Watchlists - Stale watchlists not updated in 30 days Hunting Query template version 1.0.0",
+        "description": "Entra ID (sign-in, audit and Graph activity logs) - Risky sign-in then admin action Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject21').huntingQueryVersion21]",
@@ -17077,22 +17109,18 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Sentinel Watchlists - Stale watchlists not updated in 30 days",
+                "displayName": "Entra ID (sign-in, audit and Graph activity logs) - Risky sign-in then admin action",
                 "category": "Hunting Queries",
-                "query": "// Which watchlists have not been touched in 30 days?\n// ASSUMPTION: lists expected to change more often, like leavers, deserve a shorter window.\nWatchlist\n| where TimeGenerated > ago(60d)\n| summarize Items = count(), LastUpdate = max(LastUpdatedTimeUTC) by WatchlistAlias\n| where LastUpdate < ago(30d)",
+                "query": "let risky = SigninLogs\n    | where TimeGenerated > ago(1d)\n    | where RiskLevelDuringSignIn in (\"medium\", \"high\")\n    | summarize RiskySignIn = max(TimeGenerated) by UserPrincipalName = tolower(UserPrincipalName);\nAuditLogs\n| where TimeGenerated > ago(1d)\n| extend Actor = tostring(InitiatedBy.user.userPrincipalName)\n| extend UserPrincipalName = tolower(Actor)\n| join kind=inner risky on UserPrincipalName\n| where TimeGenerated > RiskySignIn\n| project TimeGenerated, OperationName, Actor, RiskySignIn",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "Identifies Microsoft Sentinel watchlists that have not been updated in over 30 days so detections relying on enrichment stay accurate. Source guide: docs/watchlists.md."
+                    "value": "- **Risky sign-in then admin action.** Join risk-flagged sign-ins to the next AuditLogs change by the same account. Needs Entra ID P2 for populated risk fields. Source guide: identity/entra-id/README.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "DefenseEvasion"
-                  },
-                  {
-                    "name": "techniques",
-                    "value": "T1562"
+                    "value": "Discovery"
                   }
                 ]
               }
@@ -17131,7 +17159,7 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject21')._huntingQuerycontentId21]",
         "contentKind": "HuntingQuery",
-        "displayName": "Sentinel Watchlists - Stale watchlists not updated in 30 days",
+        "displayName": "Entra ID (sign-in, audit and Graph activity logs) - Risky sign-in then admin action",
         "contentProductId": "[variables('huntingQueryObject21')._huntingQuerycontentProductId21]",
         "id": "[variables('huntingQueryObject21')._huntingQuerycontentProductId21]",
         "version": "[variables('huntingQueryObject21').huntingQueryVersion21]"
@@ -17147,7 +17175,7 @@
       ],
       "condition": "[parameters('DeployHuntingQuery')]",
       "properties": {
-        "description": "Sentinel Cost - Daily billable GB ingestion trend and spike anomalies Hunting Query template version 1.0.0",
+        "description": "Sentinel Health - Data connector health summary over 7 days Hunting Query template version 1.0.0",
         "mainTemplate": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "[variables('huntingQueryObject22').huntingQueryVersion22]",
@@ -17161,22 +17189,22 @@
               "location": "[parameters('workspace-location')]",
               "properties": {
                 "eTag": "*",
-                "displayName": "Sentinel Cost - Daily billable GB ingestion trend and spike anomalies",
+                "displayName": "Sentinel Health - Data connector health summary over 7 days",
                 "category": "Hunting Queries",
-                "query": "// 04. Daily billable GB trend over 30 days with anomaly detection\n// Run in: Defender portal > Advanced hunting (with Sentinel workspace selected) or Log Analytics Logs.\n// Flags sudden ingestion spikes caused by runaway diagnostic settings, misconfigured DCRs or attack floods.\nlet start = startofday(ago(31d));\nlet end = startofday(now());\nUsage\n| where StartTime >= start and EndTime < end\n| where IsBillable == true\n| make-series DailyGB = round(sum(Quantity) / 1000.0, 2) default=0 on StartTime from start to end step 1d\n| extend (Anomalies, Score, Baseline) = series_decompose_anomalies(DailyGB, 1.5, -1, 'linefit')\n| mv-expand StartTime to typeof(datetime), DailyGB to typeof(real), Baseline to typeof(real), Anomalies to typeof(real), Score to typeof(real)\n| project Day = format_datetime(StartTime, \"yyyy-MM-dd\"), DailyGB, BaselineGB = round(Baseline, 2), AnomalyFlag = Anomalies, Score = round(Score, 2)\n| order by Day desc",
+                "query": "// Connector health at a glance over a week\nSentinelHealth\n| where TimeGenerated > ago(7d)\n| where SentinelResourceType == 'DataConnector'\n| summarize Events = count(),\n            Failures = countif(Status == 'Failure'),\n            Latest = arg_max(TimeGenerated, Status)\n    by Connector = SentinelResourceName\n| order by Failures desc",
                 "version": 2,
                 "tags": [
                   {
                     "name": "description",
-                    "value": "Detects sudden daily billable ingestion spikes over 30 days using series_decompose_anomalies on Usage. Source guide: queries/cost/04-daily-trend-and-anomalies.kql."
+                    "value": "Summarises data connector polling volume and failure counts over the last 7 days in SentinelHealth. Source guide: docs/sentinel-health.md."
                   },
                   {
                     "name": "tactics",
-                    "value": "Impact"
+                    "value": "DefenseEvasion"
                   },
                   {
                     "name": "techniques",
-                    "value": "T1496"
+                    "value": "T1562.008"
                   }
                 ]
               }
@@ -17215,10 +17243,346 @@
         "contentSchemaVersion": "3.0.0",
         "contentId": "[variables('huntingQueryObject22')._huntingQuerycontentId22]",
         "contentKind": "HuntingQuery",
-        "displayName": "Sentinel Cost - Daily billable GB ingestion trend and spike anomalies",
+        "displayName": "Sentinel Health - Data connector health summary over 7 days",
         "contentProductId": "[variables('huntingQueryObject22')._huntingQuerycontentProductId22]",
         "id": "[variables('huntingQueryObject22')._huntingQuerycontentProductId22]",
         "version": "[variables('huntingQueryObject22').huntingQueryVersion22]"
+      }
+    },
+    {
+      "type": "Microsoft.OperationalInsights/workspaces/providers/contentTemplates",
+      "apiVersion": "2023-04-01-preview",
+      "name": "[variables('huntingQueryObject23').huntingQueryTemplateSpecName23]",
+      "location": "[parameters('workspace-location')]",
+      "dependsOn": [
+        "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/contentPackages', variables('_solutionId'))]"
+      ],
+      "condition": "[parameters('DeployHuntingQuery')]",
+      "properties": {
+        "description": "Sentinel Audit - Users querying sensitive security tables Hunting Query template version 1.0.0",
+        "mainTemplate": {
+          "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+          "contentVersion": "[variables('huntingQueryObject23').huntingQueryVersion23]",
+          "parameters": {},
+          "variables": {},
+          "resources": [
+            {
+              "type": "Microsoft.OperationalInsights/savedSearches",
+              "apiVersion": "2025-07-01",
+              "name": "MSLG_Hunting_Query_23",
+              "location": "[parameters('workspace-location')]",
+              "properties": {
+                "eTag": "*",
+                "displayName": "Sentinel Audit - Users querying sensitive security tables",
+                "category": "Hunting Queries",
+                "query": "// Who queried the most sensitive tables this week\nLAQueryLogs\n| where TimeGenerated > ago(7d)\n| where QueryText has_any ('SigninLogs', 'SecurityEvent', 'SentinelAudit')\n| summarize Queries = count(), LastRun = max(TimeGenerated) by AADEmail, RequestClientApp\n| order by Queries desc",
+                "version": 2,
+                "tags": [
+                  {
+                    "name": "description",
+                    "value": "Hunts LAQueryLogs for users querying high-sensitivity security tables such as SigninLogs, SecurityEvent and SentinelAudit. Source guide: docs/sentinel-health.md."
+                  },
+                  {
+                    "name": "tactics",
+                    "value": "Discovery,Collection"
+                  },
+                  {
+                    "name": "techniques",
+                    "value": "T1087"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Microsoft.OperationalInsights/workspaces/providers/metadata",
+              "apiVersion": "2022-01-01-preview",
+              "name": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat('HuntingQuery-', last(split(resourceId('Microsoft.OperationalInsights/savedSearches', variables('huntingQueryObject23')._huntingQuerycontentId23),'/'))))]",
+              "properties": {
+                "description": "Microsoft Security Logging Guide Hunting Query 23",
+                "parentId": "[resourceId('Microsoft.OperationalInsights/savedSearches', variables('huntingQueryObject23')._huntingQuerycontentId23)]",
+                "contentId": "[variables('huntingQueryObject23')._huntingQuerycontentId23]",
+                "kind": "HuntingQuery",
+                "version": "[variables('huntingQueryObject23').huntingQueryVersion23]",
+                "source": {
+                  "kind": "Solution",
+                  "name": "Microsoft Security Logging Guide",
+                  "sourceId": "[variables('_solutionId')]"
+                },
+                "author": {
+                  "name": "jusso-dev"
+                },
+                "support": {
+                  "name": "jusso-dev",
+                  "tier": "Community",
+                  "link": "https://github.com/jusso-dev/microsoft-security-logging-guide/issues"
+                }
+              }
+            }
+          ]
+        },
+        "packageKind": "Solution",
+        "packageVersion": "[variables('_solutionVersion')]",
+        "packageName": "[variables('_solutionName')]",
+        "packageId": "[variables('_solutionId')]",
+        "contentSchemaVersion": "3.0.0",
+        "contentId": "[variables('huntingQueryObject23')._huntingQuerycontentId23]",
+        "contentKind": "HuntingQuery",
+        "displayName": "Sentinel Audit - Users querying sensitive security tables",
+        "contentProductId": "[variables('huntingQueryObject23')._huntingQuerycontentProductId23]",
+        "id": "[variables('huntingQueryObject23')._huntingQuerycontentProductId23]",
+        "version": "[variables('huntingQueryObject23').huntingQueryVersion23]"
+      }
+    },
+    {
+      "type": "Microsoft.OperationalInsights/workspaces/providers/contentTemplates",
+      "apiVersion": "2023-04-01-preview",
+      "name": "[variables('huntingQueryObject24').huntingQueryTemplateSpecName24]",
+      "location": "[parameters('workspace-location')]",
+      "dependsOn": [
+        "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/contentPackages', variables('_solutionId'))]"
+      ],
+      "condition": "[parameters('DeployHuntingQuery')]",
+      "properties": {
+        "description": "Sentinel Audit - Failed or extremely slow workspace queries Hunting Query template version 1.0.0",
+        "mainTemplate": {
+          "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+          "contentVersion": "[variables('huntingQueryObject24').huntingQueryVersion24]",
+          "parameters": {},
+          "variables": {},
+          "resources": [
+            {
+              "type": "Microsoft.OperationalInsights/savedSearches",
+              "apiVersion": "2025-07-01",
+              "name": "MSLG_Hunting_Query_24",
+              "location": "[parameters('workspace-location')]",
+              "properties": {
+                "eTag": "*",
+                "displayName": "Sentinel Audit - Failed or extremely slow workspace queries",
+                "category": "Hunting Queries",
+                "query": "// Failed or extremely slow queries\nLAQueryLogs\n| where TimeGenerated > ago(7d)\n| where ResponseCode != 200 or ResponseDurationMs > 300000\n| project TimeGenerated, AADEmail, ResponseCode, ResponseDurationMs, RequestClientApp, QueryText",
+                "version": 2,
+                "tags": [
+                  {
+                    "name": "description",
+                    "value": "Finds failed queries (ResponseCode != 200) or queries taking over 5 minutes in LAQueryLogs. Source guide: docs/sentinel-health.md."
+                  },
+                  {
+                    "name": "tactics",
+                    "value": "Impact"
+                  },
+                  {
+                    "name": "techniques",
+                    "value": "T1499"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Microsoft.OperationalInsights/workspaces/providers/metadata",
+              "apiVersion": "2022-01-01-preview",
+              "name": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat('HuntingQuery-', last(split(resourceId('Microsoft.OperationalInsights/savedSearches', variables('huntingQueryObject24')._huntingQuerycontentId24),'/'))))]",
+              "properties": {
+                "description": "Microsoft Security Logging Guide Hunting Query 24",
+                "parentId": "[resourceId('Microsoft.OperationalInsights/savedSearches', variables('huntingQueryObject24')._huntingQuerycontentId24)]",
+                "contentId": "[variables('huntingQueryObject24')._huntingQuerycontentId24]",
+                "kind": "HuntingQuery",
+                "version": "[variables('huntingQueryObject24').huntingQueryVersion24]",
+                "source": {
+                  "kind": "Solution",
+                  "name": "Microsoft Security Logging Guide",
+                  "sourceId": "[variables('_solutionId')]"
+                },
+                "author": {
+                  "name": "jusso-dev"
+                },
+                "support": {
+                  "name": "jusso-dev",
+                  "tier": "Community",
+                  "link": "https://github.com/jusso-dev/microsoft-security-logging-guide/issues"
+                }
+              }
+            }
+          ]
+        },
+        "packageKind": "Solution",
+        "packageVersion": "[variables('_solutionVersion')]",
+        "packageName": "[variables('_solutionName')]",
+        "packageId": "[variables('_solutionId')]",
+        "contentSchemaVersion": "3.0.0",
+        "contentId": "[variables('huntingQueryObject24')._huntingQuerycontentId24]",
+        "contentKind": "HuntingQuery",
+        "displayName": "Sentinel Audit - Failed or extremely slow workspace queries",
+        "contentProductId": "[variables('huntingQueryObject24')._huntingQuerycontentProductId24]",
+        "id": "[variables('huntingQueryObject24')._huntingQuerycontentProductId24]",
+        "version": "[variables('huntingQueryObject24').huntingQueryVersion24]"
+      }
+    },
+    {
+      "type": "Microsoft.OperationalInsights/workspaces/providers/contentTemplates",
+      "apiVersion": "2023-04-01-preview",
+      "name": "[variables('huntingQueryObject25').huntingQueryTemplateSpecName25]",
+      "location": "[parameters('workspace-location')]",
+      "dependsOn": [
+        "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/contentPackages', variables('_solutionId'))]"
+      ],
+      "condition": "[parameters('DeployHuntingQuery')]",
+      "properties": {
+        "description": "Sentinel Watchlists - Stale watchlists not updated in 30 days Hunting Query template version 1.0.0",
+        "mainTemplate": {
+          "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+          "contentVersion": "[variables('huntingQueryObject25').huntingQueryVersion25]",
+          "parameters": {},
+          "variables": {},
+          "resources": [
+            {
+              "type": "Microsoft.OperationalInsights/savedSearches",
+              "apiVersion": "2025-07-01",
+              "name": "MSLG_Hunting_Query_25",
+              "location": "[parameters('workspace-location')]",
+              "properties": {
+                "eTag": "*",
+                "displayName": "Sentinel Watchlists - Stale watchlists not updated in 30 days",
+                "category": "Hunting Queries",
+                "query": "// Which watchlists have not been touched in 30 days?\n// ASSUMPTION: lists expected to change more often, like leavers, deserve a shorter window.\nWatchlist\n| where TimeGenerated > ago(60d)\n| summarize Items = count(), LastUpdate = max(LastUpdatedTimeUTC) by WatchlistAlias\n| where LastUpdate < ago(30d)",
+                "version": 2,
+                "tags": [
+                  {
+                    "name": "description",
+                    "value": "Identifies Microsoft Sentinel watchlists that have not been updated in over 30 days so detections relying on enrichment stay accurate. Source guide: docs/watchlists.md."
+                  },
+                  {
+                    "name": "tactics",
+                    "value": "DefenseEvasion"
+                  },
+                  {
+                    "name": "techniques",
+                    "value": "T1562"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Microsoft.OperationalInsights/workspaces/providers/metadata",
+              "apiVersion": "2022-01-01-preview",
+              "name": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat('HuntingQuery-', last(split(resourceId('Microsoft.OperationalInsights/savedSearches', variables('huntingQueryObject25')._huntingQuerycontentId25),'/'))))]",
+              "properties": {
+                "description": "Microsoft Security Logging Guide Hunting Query 25",
+                "parentId": "[resourceId('Microsoft.OperationalInsights/savedSearches', variables('huntingQueryObject25')._huntingQuerycontentId25)]",
+                "contentId": "[variables('huntingQueryObject25')._huntingQuerycontentId25]",
+                "kind": "HuntingQuery",
+                "version": "[variables('huntingQueryObject25').huntingQueryVersion25]",
+                "source": {
+                  "kind": "Solution",
+                  "name": "Microsoft Security Logging Guide",
+                  "sourceId": "[variables('_solutionId')]"
+                },
+                "author": {
+                  "name": "jusso-dev"
+                },
+                "support": {
+                  "name": "jusso-dev",
+                  "tier": "Community",
+                  "link": "https://github.com/jusso-dev/microsoft-security-logging-guide/issues"
+                }
+              }
+            }
+          ]
+        },
+        "packageKind": "Solution",
+        "packageVersion": "[variables('_solutionVersion')]",
+        "packageName": "[variables('_solutionName')]",
+        "packageId": "[variables('_solutionId')]",
+        "contentSchemaVersion": "3.0.0",
+        "contentId": "[variables('huntingQueryObject25')._huntingQuerycontentId25]",
+        "contentKind": "HuntingQuery",
+        "displayName": "Sentinel Watchlists - Stale watchlists not updated in 30 days",
+        "contentProductId": "[variables('huntingQueryObject25')._huntingQuerycontentProductId25]",
+        "id": "[variables('huntingQueryObject25')._huntingQuerycontentProductId25]",
+        "version": "[variables('huntingQueryObject25').huntingQueryVersion25]"
+      }
+    },
+    {
+      "type": "Microsoft.OperationalInsights/workspaces/providers/contentTemplates",
+      "apiVersion": "2023-04-01-preview",
+      "name": "[variables('huntingQueryObject26').huntingQueryTemplateSpecName26]",
+      "location": "[parameters('workspace-location')]",
+      "dependsOn": [
+        "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/contentPackages', variables('_solutionId'))]"
+      ],
+      "condition": "[parameters('DeployHuntingQuery')]",
+      "properties": {
+        "description": "Sentinel Cost - Daily billable GB ingestion trend and spike anomalies Hunting Query template version 1.0.0",
+        "mainTemplate": {
+          "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+          "contentVersion": "[variables('huntingQueryObject26').huntingQueryVersion26]",
+          "parameters": {},
+          "variables": {},
+          "resources": [
+            {
+              "type": "Microsoft.OperationalInsights/savedSearches",
+              "apiVersion": "2025-07-01",
+              "name": "MSLG_Hunting_Query_26",
+              "location": "[parameters('workspace-location')]",
+              "properties": {
+                "eTag": "*",
+                "displayName": "Sentinel Cost - Daily billable GB ingestion trend and spike anomalies",
+                "category": "Hunting Queries",
+                "query": "// 04. Daily billable GB trend over 30 days with anomaly detection\n// Run in: Defender portal > Advanced hunting (with Sentinel workspace selected) or Log Analytics Logs.\n// Flags sudden ingestion spikes caused by runaway diagnostic settings, misconfigured DCRs or attack floods.\nlet start = startofday(ago(31d));\nlet end = startofday(now());\nUsage\n| where StartTime >= start and EndTime < end\n| where IsBillable == true\n| make-series DailyGB = round(sum(Quantity) / 1000.0, 2) default=0 on StartTime from start to end step 1d\n| extend (Anomalies, Score, Baseline) = series_decompose_anomalies(DailyGB, 1.5, -1, 'linefit')\n| mv-expand StartTime to typeof(datetime), DailyGB to typeof(real), Baseline to typeof(real), Anomalies to typeof(real), Score to typeof(real)\n| project Day = format_datetime(StartTime, \"yyyy-MM-dd\"), DailyGB, BaselineGB = round(Baseline, 2), AnomalyFlag = Anomalies, Score = round(Score, 2)\n| order by Day desc",
+                "version": 2,
+                "tags": [
+                  {
+                    "name": "description",
+                    "value": "Detects sudden daily billable ingestion spikes over 30 days using series_decompose_anomalies on Usage. Source guide: queries/cost/04-daily-trend-and-anomalies.kql."
+                  },
+                  {
+                    "name": "tactics",
+                    "value": "Impact"
+                  },
+                  {
+                    "name": "techniques",
+                    "value": "T1496"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Microsoft.OperationalInsights/workspaces/providers/metadata",
+              "apiVersion": "2022-01-01-preview",
+              "name": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/',concat('HuntingQuery-', last(split(resourceId('Microsoft.OperationalInsights/savedSearches', variables('huntingQueryObject26')._huntingQuerycontentId26),'/'))))]",
+              "properties": {
+                "description": "Microsoft Security Logging Guide Hunting Query 26",
+                "parentId": "[resourceId('Microsoft.OperationalInsights/savedSearches', variables('huntingQueryObject26')._huntingQuerycontentId26)]",
+                "contentId": "[variables('huntingQueryObject26')._huntingQuerycontentId26]",
+                "kind": "HuntingQuery",
+                "version": "[variables('huntingQueryObject26').huntingQueryVersion26]",
+                "source": {
+                  "kind": "Solution",
+                  "name": "Microsoft Security Logging Guide",
+                  "sourceId": "[variables('_solutionId')]"
+                },
+                "author": {
+                  "name": "jusso-dev"
+                },
+                "support": {
+                  "name": "jusso-dev",
+                  "tier": "Community",
+                  "link": "https://github.com/jusso-dev/microsoft-security-logging-guide/issues"
+                }
+              }
+            }
+          ]
+        },
+        "packageKind": "Solution",
+        "packageVersion": "[variables('_solutionVersion')]",
+        "packageName": "[variables('_solutionName')]",
+        "packageId": "[variables('_solutionId')]",
+        "contentSchemaVersion": "3.0.0",
+        "contentId": "[variables('huntingQueryObject26')._huntingQuerycontentId26]",
+        "contentKind": "HuntingQuery",
+        "displayName": "Sentinel Cost - Daily billable GB ingestion trend and spike anomalies",
+        "contentProductId": "[variables('huntingQueryObject26')._huntingQuerycontentProductId26]",
+        "id": "[variables('huntingQueryObject26')._huntingQuerycontentProductId26]",
+        "version": "[variables('huntingQueryObject26').huntingQueryVersion26]"
       }
     },
     {
