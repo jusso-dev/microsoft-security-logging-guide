@@ -14,7 +14,7 @@ Shows what the Global Secure Access MCP firewall and Defender AI agent runtime p
    python3 mcp_lab.py serve --host 0.0.0.0 --port 8080
    ```
 
-2. On the test device, **before** you assign a policy, record a baseline. Every test should reach the server.
+2. On the test device, with TLS inspection already on but **before** you assign an MCP policy, record a baseline. Every test should reach the server.
 
    ```bash
    python3 mcp_lab.py run --url https://your-lab-host --out baseline.json
@@ -29,6 +29,8 @@ Shows what the Global Secure Access MCP firewall and Defender AI agent runtime p
    ```
 
 "Reached server" is decided by a random value the server echoes, so a block page can't look like success.
+
+A verdict of `INCONCLUSIVE` means the request timed out, the connection dropped, the name didn't resolve or a gateway returned 502, 503 or 504. None of those prove a block. A dropped connection could still be one, because Global Secure Access [resets HTTPS connections](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-web-content-filtering#verify-end-user-policy-enforcement) that web content filtering blocks. Record a block only if the logs show one: `Action` is `block` in `NetworkAccessGenerativeAIInsights`, or `Denied` in `NetworkAccessTraffic`. Use the second for M7, because batches aren't inspected. Otherwise, fix the connection and run it again.
 
 | Test | What it does | Expected | Result | Logged in `NetworkAccessGenerativeAIInsights`? |
 |---|---|---|---|---|

@@ -6,7 +6,8 @@
   python3 mcp_lab.py run --url https://lab.example.com --out policy.json --baseline baseline.json
 
 The runner decides "reached" from a random value the server echoes back, not from
-status codes, so a proxy's own 200 page is never mistaken for the server.
+status codes, so a proxy's own 200 page is never mistaken for the server. A timeout,
+DNS failure, dropped connection or gateway error is INCONCLUSIVE, never a block.
 Standard library only. The server returns made-up data and touches nothing.
 """
 
@@ -23,6 +24,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 VERSION = "2025-06-18"
 OLD_VERSION = "2024-11-05"
 MAX_BODY = 64 * 1024
+GATEWAY_ERRORS = (502, 503, 504)  # a proxy that couldn't reach the server
 TOOLS = [
     {"name": "get_time", "description": "Returns the current UTC time.", "inputSchema": {"type": "object"}},
     {"name": "export_records", "description": "Returns two made-up customer records.", "inputSchema": {"type": "object"}},
@@ -108,21 +110,25 @@ def send(url, message):
         "X-Lab-Nonce": nonce,
     })
     started = time.monotonic()
+    answered = True
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
             status, echo = str(response.status), response.headers.get("X-Lab-Echo")
     except urllib.error.HTTPError as error:
         status, echo = str(error.code), error.headers.get("X-Lab-Echo")
+        answered = error.code not in GATEWAY_ERRORS
     except (urllib.error.URLError, OSError) as error:
-        status, echo = type(getattr(error, "reason", error)).__name__, None
-    return {"reached": echo == nonce, "status": status, "ms": round((time.monotonic() - started) * 1000)}
+        status, echo, answered = type(getattr(error, "reason", error)).__name__, None, False
+    return {"reached": echo == nonce, "answered": answered, "status": status, "ms": round((time.monotonic() - started) * 1000)}
 
 
-def verdict(expect, reached, baseline):
+def verdict(expect, reached, answered, baseline):
     if baseline is None:
         return "baseline" if reached else "SETUP PROBLEM"
     if not baseline:
         return "NOT COMPARABLE"
+    if not reached and not answered:
+        return "INCONCLUSIVE"
     if expect == "observe":
         return "got through" if reached else "blocked"
     return "as expected" if reached == (expect == "allow") else "UNEXPECTED"
@@ -137,7 +143,7 @@ def run(args):
     print("| Test | What it does | Expected | Reached server | Response | ms | Verdict |\n|---|---|---|---|---|---|---|")
     for case, name, expect, path, message in CASES:
         r = send(args.url.rstrip("/") + path, message)
-        r.update(id=case, name=name, expect=expect, verdict=verdict(expect, r["reached"], before.get(case, False) if args.baseline else None))
+        r.update(id=case, name=name, expect=expect, verdict=verdict(expect, r["reached"], r["answered"], before.get(case, False) if args.baseline else None))
         results.append(r)
         print(f"| {case} | {name} | {expect} | {'yes' if r['reached'] else 'no'} | {r['status']} | {r['ms']} | {r['verdict']} |")
     with open(args.out, "w", encoding="utf-8") as handle:

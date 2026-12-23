@@ -36,8 +36,10 @@ You need both to cover an agent that uses local and remote tools.
 1. On a test device, turn on runtime protection in Audit from an elevated PowerShell: `Set-MpPreference -AiAgentProtection Audit`.
 2. Close every agent and terminal, then open new ones.
 3. Run [Microsoft's demonstration](https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstration-ai-agent-runtime-protection), which uses a harmless test string.
-4. For the MCP firewall, turn on TLS inspection, create an MCP policy, link it to a security profile and assign that with Conditional Access.
-5. Run the [agent controls lab](../../labs/agent-controls/README.md) to see what each control catches.
+4. Send the MCP firewall's logs to your Sentinel workspace. In the Entra admin centre, go to **Entra ID > Monitoring & health > Diagnostic settings** and add a setting with the `NetworkAccessGenerativeAIInsights` and `NetworkAccessTrafficLogs` categories ([steps](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-sentinel-integration#configure-microsoft-entra-diagnostic-settings)). Without it, the queries on this page have no data. Skip this if you've already set up [Global Secure Access](../../identity/entra-global-secure-access/README.md) logging with both categories.
+5. Turn on TLS inspection. Then, before any MCP policy applies to the test device, record the baseline in part 1 of the [agent controls lab](../../labs/agent-controls/README.md).
+6. Create an MCP policy, link it to a security profile and assign that with Conditional Access.
+7. Run part 1 of the lab again and compare it with the baseline. Then run part 2 to test runtime protection.
 
 ## Best-practice security configuration
 
@@ -102,7 +104,7 @@ NetworkAccessGenerativeAIInsights
 // Hunt: repeated attempts at a blocked MCP tool
 NetworkAccessGenerativeAIInsights
 | where TimeGenerated > ago(7d)
-| where Activity =~ "MCP" and Action =~ "block"
+| where Activity =~ "MCP" and SubActivity =~ "tools/call" and Action =~ "block"
 | summarize Attempts = count(), Sessions = dcount(SessionId), LastSeen = max(TimeGenerated) by UserPrincipalName, McpClientName, DestinationUrl, McpPrimitiveNames
 | where Attempts >= 5
 | order by Attempts desc

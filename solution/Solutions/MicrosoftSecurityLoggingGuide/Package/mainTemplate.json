@@ -15671,7 +15671,7 @@
                 "eTag": "*",
                 "displayName": "Local AI agents (Defender runtime protection and MCP firewall) - repeated attempts at a blocked MCP tool",
                 "category": "Hunting Queries",
-                "query": "// Hunt: repeated attempts at a blocked MCP tool\nNetworkAccessGenerativeAIInsights\n| where TimeGenerated > ago(7d)\n| where Activity =~ \"MCP\" and Action =~ \"block\"\n| summarize Attempts = count(), Sessions = dcount(SessionId), LastSeen = max(TimeGenerated) by UserPrincipalName, McpClientName, DestinationUrl, McpPrimitiveNames\n| where Attempts >= 5\n| order by Attempts desc",
+                "query": "// Hunt: repeated attempts at a blocked MCP tool\nNetworkAccessGenerativeAIInsights\n| where TimeGenerated > ago(7d)\n| where Activity =~ \"MCP\" and SubActivity =~ \"tools/call\" and Action =~ \"block\"\n| summarize Attempts = count(), Sessions = dcount(SessionId), LastSeen = max(TimeGenerated) by UserPrincipalName, McpClientName, DestinationUrl, McpPrimitiveNames\n| where Attempts >= 5\n| order by Attempts desc",
                 "version": 2,
                 "tags": [
                   {

@@ -12,7 +12,7 @@ query: |
   // Hunt: repeated attempts at a blocked MCP tool
   NetworkAccessGenerativeAIInsights
   | where TimeGenerated > ago(7d)
-  | where Activity =~ "MCP" and Action =~ "block"
+  | where Activity =~ "MCP" and SubActivity =~ "tools/call" and Action =~ "block"
   | summarize Attempts = count(), Sessions = dcount(SessionId), LastSeen = max(TimeGenerated) by UserPrincipalName, McpClientName, DestinationUrl, McpPrimitiveNames
   | where Attempts >= 5
   | order by Attempts desc
