@@ -1,0 +1,30 @@
+id: c0b5fdbc-d8f5-5bb9-8fe7-4fcc18514674
+name: 'Entra Agent ID - write calls made with an agent''s token'
+description: |
+  Follows an agent's sign-ins to the write calls made with those tokens. Source guide: identity/entra-agent-id/README.md.
+requiredDataConnectors:
+  - connectorId: AzureActiveDirectory
+    dataTypes:
+      - AADServicePrincipalSignInLogs
+      - MicrosoftGraphActivityLogs
+tactics:
+  - Discovery
+query: |
+  // Hunt: write calls made with an agent's token
+  let AgentTokens = AADServicePrincipalSignInLogs
+      | where TimeGenerated > ago(1d)
+      | extend AgentInfo = parse_json(Agent)
+      | where tostring(AgentInfo.agentType) =~ "agenticAppInstance"
+      | project UniqueTokenIdentifier, ServicePrincipalName, SignInIP = IPAddress;
+  MicrosoftGraphActivityLogs
+  | where TimeGenerated > ago(1d)
+  | where RequestMethod in ("POST", "PATCH", "PUT", "DELETE")
+  | join kind=inner AgentTokens on $left.SignInActivityId == $right.UniqueTokenIdentifier
+  | summarize Calls = count(), Failures = countif(ResponseStatusCode >= 400), Endpoints = make_set(tostring(split(RequestUri, "?")[0]), 25) by ServicePrincipalName, RequestMethod, SignInIP
+  | order by Calls desc
+entityMappings:
+  - entityType: Account
+    fieldMappings:
+      - identifier: Name
+        columnName: ServicePrincipalName
+version: 1.0.0

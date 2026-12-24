@@ -1,0 +1,27 @@
+id: a930c147-7e22-544b-9438-485a37d3c1ac
+name: 'Local AI agents (Defender runtime protection and MCP firewall) - MCP servers seen for the first time in the last day'
+description: |
+  MCP servers seen for the first time in the last day Source guide: ai/local-ai-agents/README.md.
+requiredDataConnectors:
+  - connectorId: GlobalSecureAccess
+    dataTypes:
+      - NetworkAccessGenerativeAIInsights
+tactics:
+  - Discovery
+query: |
+  // Hunt: MCP servers seen for the first time in the last day
+  let Known = NetworkAccessGenerativeAIInsights
+      | where TimeGenerated between (ago(14d) .. ago(1d))
+      | where Activity =~ "MCP"
+      | distinct DestinationUrl;
+  NetworkAccessGenerativeAIInsights
+  | where TimeGenerated > ago(1d)
+  | where Activity =~ "MCP" and DestinationUrl !in (Known)
+  | summarize FirstSeen = min(TimeGenerated), Users = make_set(UserPrincipalName, 25), Tools = make_set(McpPrimitiveNames, 25) by DestinationUrl, McpServerName
+  | order by FirstSeen desc
+entityMappings:
+  - entityType: URL
+    fieldMappings:
+      - identifier: Url
+        columnName: DestinationUrl
+version: 1.0.0

@@ -1,0 +1,28 @@
+id: 87516c11-a8a9-52ce-9c41-233bc1c1608a
+name: 'Local AI agents (Defender runtime protection and MCP firewall) - repeated attempts at a blocked MCP tool'
+description: |
+  repeated attempts at a blocked MCP tool Source guide: ai/local-ai-agents/README.md.
+requiredDataConnectors:
+  - connectorId: GlobalSecureAccess
+    dataTypes:
+      - NetworkAccessGenerativeAIInsights
+tactics:
+  - Discovery
+query: |
+  // Hunt: repeated attempts at a blocked MCP tool
+  NetworkAccessGenerativeAIInsights
+  | where TimeGenerated > ago(7d)
+  | where Activity =~ "MCP" and SubActivity =~ "tools/call" and Action =~ "block"
+  | summarize Attempts = count(), Sessions = dcount(SessionId), LastSeen = max(TimeGenerated) by UserPrincipalName, McpClientName, DestinationUrl, McpPrimitiveNames
+  | where Attempts >= 5
+  | order by Attempts desc
+entityMappings:
+  - entityType: Account
+    fieldMappings:
+      - identifier: FullName
+        columnName: UserPrincipalName
+  - entityType: URL
+    fieldMappings:
+      - identifier: Url
+        columnName: DestinationUrl
+version: 1.0.0

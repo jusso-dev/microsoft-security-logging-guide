@@ -1,7 +1,7 @@
 {
   "Name": "Microsoft Security Logging Guide",
   "Author": "jusso-dev",
-  "Description": "Community Microsoft Sentinel Content Hub V3 solution generated from the [Microsoft security logging guide](https://github.com/jusso-dev/microsoft-security-logging-guide). Packages 122 analytic rule templates, 22 hunting queries and 2 operational workbooks.",
+  "Description": "Community Microsoft Sentinel Content Hub V3 solution generated from the [Microsoft security logging guide](https://github.com/jusso-dev/microsoft-security-logging-guide). Packages 122 analytic rule templates, 26 hunting queries and 2 operational workbooks.",
   "Analytic Rules": [
     "Analytic Rules/azure_openai_ai_foundry_C1_Azure_OpenAI_or_Foundry_API_keys_listed_or.yaml",
     "Analytic Rules/azure_openai_ai_foundry_C2_Spike_in_HTTP_401_403_or_429_responses_on.yaml",
@@ -128,6 +128,8 @@
   ],
   "Hunting Queries": [
     "Hunting Queries/azure_openai_ai_foundry_H1_Repeated_HTTP_400_responses_on_chat.yaml",
+    "Hunting Queries/local_ai_agents_H1_MCP_servers_seen_for_the_first_time_in.yaml",
+    "Hunting Queries/local_ai_agents_H2_repeated_attempts_at_a_blocked_MCP_tool.yaml",
     "Hunting Queries/microsoft_365_copilot_H1_Copilot_activity_by_users_who_had_a.yaml",
     "Hunting Queries/aks_H1_Recommended_hunt_Anonymous_or_failed.yaml",
     "Hunting Queries/app_service_functions_H1_Recommended_hunt_IP_restriction_denials.yaml",
@@ -143,6 +145,8 @@
     "Hunting Queries/azure_devops_H1_PATs_used_from_3_or_more_distinct_IPs.yaml",
     "Hunting Queries/github_H1_First_time_actors_creating_SSH_keys_or.yaml",
     "Hunting Queries/intune_H1_Confirm_with_a_sample_before_relying_on.yaml",
+    "Hunting Queries/entra_agent_id_H1_agents_acting_on_behalf_of_people.yaml",
+    "Hunting Queries/entra_agent_id_H2_write_calls_made_with_an_agent_s_token.yaml",
     "Hunting Queries/entra_id_H1_Risky_sign_in_then_admin_action.yaml",
     "Hunting Queries/sentinel_health_H1_connector_health_summary.yaml",
     "Hunting Queries/sentinel_audit_H2_sensitive_table_query_audit.yaml",

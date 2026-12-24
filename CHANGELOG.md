@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## Unreleased
 
+### Added
+
+- [Microsoft Entra Agent ID](identity/entra-agent-id/README.md) guide (draft): which logs show AI agents, how to tell the sign-in flows apart, and where the audit log can mislabel an agent.
+- [Local AI agents](ai/local-ai-agents/README.md) guide (draft): what Defender runtime protection and the Global Secure Access MCP firewall each see.
+- [Agent controls lab](labs/agent-controls/README.md): a harmless MCP server, a test runner and blank results tables for both controls.
+
 ### Changed
 
 - **21 Dec 2026 nightly refresh.** Partial check of the Defender best-practice handbook, the first file in the drift report, against the pages it cites for ASR rules, controlled folder access and attack disruption exclusions:

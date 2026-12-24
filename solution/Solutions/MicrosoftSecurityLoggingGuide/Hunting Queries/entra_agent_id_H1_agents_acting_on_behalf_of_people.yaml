@@ -1,0 +1,25 @@
+id: 5c8099e8-e85c-55c2-b533-6aade9618fd9
+name: 'Entra Agent ID - agents acting on behalf of people'
+description: |
+  Lists the agents using a person's access, and what they reached. Source guide: identity/entra-agent-id/README.md.
+requiredDataConnectors:
+  - connectorId: AzureActiveDirectory
+    dataTypes:
+      - AADNonInteractiveUserSignInLogs
+tactics:
+  - Discovery
+query: |
+  // Hunt: agents acting on behalf of people
+  AADNonInteractiveUserSignInLogs
+  | where TimeGenerated > ago(7d)
+  | extend AgentInfo = parse_json(Agent)
+  | where tostring(AgentInfo.agentType) =~ "agenticAppInstance" and tostring(AgentInfo.agentSubjectType) !~ "agentIDuser"
+  | where ResultType == "0"
+  | summarize SignIns = count(), People = dcount(UserPrincipalName), Resources = make_set(ResourceDisplayName, 25), LastSeen = max(TimeGenerated) by AppDisplayName, AppId, Blueprint = tostring(AgentInfo.parentAppId)
+  | order by People desc
+entityMappings:
+  - entityType: CloudApplication
+    fieldMappings:
+      - identifier: AppId
+        columnName: AppId
+version: 1.0.0
