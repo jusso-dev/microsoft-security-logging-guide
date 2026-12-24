@@ -14,6 +14,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- **24 Dec 2026 nightly refresh.** Partial check of the five files in the drift report. One guide was corrected:
+  - [Microsoft Purview Data Loss Prevention](data-security/purview-dlp/README.md): `DataSecurityEvents` is now marked as Preview, per the [advanced hunting schema tables](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables) page (updated 24 Dec 2026).
+  - Checked and matching, no change: the [Defender for Cloud Apps release notes](https://learn.microsoft.com/en-us/defender-cloud-apps/release-notes) (updated 21 Dec 2026) for SSPM default enablement (December 2026), unified RBAC default (August 2026) and file policy retirement (6 January 2027). The [DLP investigation page](https://learn.microsoft.com/en-us/defender-xdr/dlp-investigate-alerts-defender) (updated 8 Dec 2026) confirms the early October 2026 built-in DLP alert tuning rule and the E5 licence requirement.
+  - Not confirmed: the Defender XDR solution version in the Defender for Endpoint guide (3.2.4). The GitHub folder listing does not show the version, and the drift report cites a 3.2.5 packaging commit that was not checked.
+  - "Last verified" dates are unchanged for all five files. The full link and table checks were not run, and the other drift-report pages were not checked this run.
+  - The markdown lint and style checks were not run in this session because the shell sandbox would not start.
+
 - **21 Dec 2026 nightly refresh.** Partial check of the Defender best-practice handbook, the first file in the drift report, against the pages it cites for ASR rules, controlled folder access and attack disruption exclusions:
   - [Defender best-practice configurations](docs/defender-best-practices.md): the ASR rules row now follows the [ASR rules overview](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction) (updated 14 Dec 2026). Microsoft recommends Block mode for the standard protection rules without extensive testing, with WMI event subscription persistence the exception when Configuration Manager is used. Other rules still start in Audit. The row previously said to start every rule in Audit.
   - Checked and matching, no change: the [controlled folder access](https://learn.microsoft.com/en-us/defender-endpoint/controlled-folders) page (updated 14 Dec 2026) still recommends Audit mode before Block, and the [attack disruption exclusions](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption-exclusions) page (updated 5 Dec 2026) still lists user, device group and IP exclusions.
