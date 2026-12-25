@@ -47,7 +47,7 @@ If you do stream tables, start with `DeviceProcessEvents`, `DeviceNetworkEvents`
 | Defender XDR portal access | Any one of several licences, including Microsoft 365 E5, E3 with the Microsoft Defender Suite add-on, any Defender for Endpoint plan, or Microsoft 365 Business Premium |
 | Automatic attack disruption and threat analytics | Require Defender for Endpoint Plan 2 |
 | Sentinel | Pay-as-you-go or commitment tier. Incidents and alerts are free to ingest. Raw advanced hunting tables are charged |
-| ISOC 90-day retention | Microsoft Defender Suite, Microsoft 365 E5 or Microsoft 365 E7. Retention can be extended up to 180 days at extra cost |
+| ISOC 90-day retention | Microsoft Defender Suite, Microsoft 365 E5 or Microsoft 365 E7, from 15 Nov 2026. Extended retention starts at 180 days and carries extra charges ([ISOC data retention and billing](https://learn.microsoft.com/en-us/defender-xdr/integrated-security-operations-data-billing-retention)) |
 
 The device tables are populated by the MDE sensor, not by Windows audit policy. There is no audit setting to turn on before endpoint data lands in advanced hunting.
 
@@ -165,7 +165,7 @@ Query 5 uses `Timestamp` rather than `TimeGenerated` because advanced hunting sc
 
 Two Content Hub solutions cover MDE:
 
-- **Microsoft Defender XDR** (version 3.2.4, Dec 2026): the connector plus the analytic rules below, hunting queries and workbooks.
+- **Microsoft Defender XDR** (version 3.2.5, 15 Dec 2026): the connector plus the analytic rules below, hunting queries and workbooks.
 - **Microsoft Defender for Endpoint** (version 3.2.1, Oct 2026): the MDE playbooks, two hunting queries and one IOC rule (Aqua Blizzard AV hits, which reads `SecurityAlert`).
 
 Each rule needs the tables it queries streamed to Sentinel. If you're not streaming, run the same logic as a Defender XDR custom detection instead. Most rules below run hourly.
